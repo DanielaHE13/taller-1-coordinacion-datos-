@@ -1,0 +1,21 @@
+services:
+  coordinador:
+    entrypoint: []
+    command: ["python", "-u", "/app/iniciar_saga.py"]
+    environment:
+      SAGA_NODOS_URLS: "http://100.101.47.119:5000,http://100.92.63.103:5000,http://100.98.74.61:5000"
+      SAGA_LIDER_URL: "http://100.92.63.103:5000"
+      SAGA_REPLICA_URL: "http://100.98.74.61:5000"
+      SAGA_RESERVAS_URL: "http://reservas:50052"
+      SAGA_RECURSO: "node2"
+      SAGA_DB: "/app/datos/sagas_taller2.sqlite3"
+      RABBITMQ_HOST: "100.125.242.122"
+    volumes:
+      - ./saga/inventario.py:/app/taller2/saga/inventario.py:ro
+      - ./coordinador/iniciar_saga.py:/app/iniciar_saga.py:ro
+    secrets:
+      - rabbitmq_password
+
+secrets:
+  rabbitmq_password:
+    file: ./config/rabbitmq.password.local

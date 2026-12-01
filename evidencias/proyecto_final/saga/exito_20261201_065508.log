@@ -1,0 +1,8 @@
+<stdin>:24: DeprecationWarning: BlockingConnection is deprecated and will be removed in Pika 2.0. Use Connection instead, which runs its own IOLoop on a background thread and provides a thread-safe blocking API that does not stall heartbeats on slow message processing. See https://pika.github.io/pika/latest/modules/adapters/thread_safe/
+2026-12-01T06:55:09.196476+00:00 | RABBITMQ_AUTENTICADO
+2026-12-01T06:55:09.219235+00:00 | SAGA_ID=cbd35c90-92b0-4042-a982-6c7fedeec88f
+2026-12-01T06:55:10.063666+00:00 | SOLICITUD=1 | EXITO=True | ID=cbd35c90-92b0-4042-a982-6c7fedeec88f | Saga completada.
+2026-12-01T06:55:10.073688+00:00 | SOLICITUD=2 | EXITO=True | ID=cbd35c90-92b0-4042-a982-6c7fedeec88f | Saga completada.
+2026-12-01T06:55:10.310014+00:00 | ESTADO_PERSISTIDO=completada
+2026-12-01T06:55:10.311446+00:00 | REPLICA_VERIFICADA | node2 | CPU_DISPONIBLE=1
+2026-12-01T06:55:10.311474+00:00 | DOS_SOLICITUDES_MISMO_UUID | UNA_CPU_DESCONTADA

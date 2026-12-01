@@ -1,0 +1,31 @@
+services:
+  reservas:
+    image: pf-coordinador:1
+    restart: unless-stopped
+    command:
+      - python
+      - -u
+      - -m
+      - taller2.saga.servicio_reservas
+    environment:
+      TALLER_TOKEN: "${TALLER_TOKEN:?Falta TALLER_TOKEN}"
+      RESERVAS_HOST: "0.0.0.0"
+      RESERVAS_PORT: "50052"
+      RESERVAS_CAPACIDAD_CPU: "2"
+    ports:
+      - "100.92.63.103:50052:50052"
+    volumes:
+      - reservas_datos:/app/datos
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import socket; s=socket.create_connection(('127.0.0.1',50052),2); s.close()"
+      interval: 5s
+      timeout: 5s
+      retries: 12
+      start_period: 10s
+
+volumes:
+  reservas_datos:

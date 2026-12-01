@@ -1,0 +1,27 @@
+services:
+  coordinador:
+    image: pf-coordinador:1
+    build:
+      context: .
+      dockerfile: Dockerfile.coordinador
+    restart: unless-stopped
+    environment:
+      TALLER_TOKEN: "${TALLER_TOKEN:?Falta TALLER_TOKEN}"
+      NODE_ID: nodo2
+    ports:
+      - "100.92.63.103:50051:50051"
+    volumes:
+      - sagas_datos:/app/datos
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import grpc; grpc.channel_ready_future(grpc.insecure_channel('127.0.0.1:50051')).result(timeout=2)"
+      interval: 5s
+      timeout: 5s
+      retries: 12
+      start_period: 15s
+
+volumes:
+  sagas_datos:

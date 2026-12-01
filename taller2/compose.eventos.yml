@@ -1,0 +1,21 @@
+# PF_CONSUMIDOR_METRICAS_V1
+services:
+  eventos:
+    image: pf-coordinador:1
+    restart: unless-stopped
+    entrypoint: []
+    command: ["python", "-u", "/app/consumir_metricas.py"]
+    environment:
+      RABBITMQ_HOST: "100.125.242.122"
+      EVENTOS_DB: /app/datos/metricas.sqlite3
+    volumes:
+      - ./coordinador/consumir_metricas.py:/app/consumir_metricas.py:ro
+      - eventos_metricas_datos:/app/datos
+    secrets:
+      - rabbitmq_password
+    stop_grace_period: 15s
+volumes:
+  eventos_metricas_datos:
+secrets:
+  rabbitmq_password:
+    file: ./config/rabbitmq.password.local

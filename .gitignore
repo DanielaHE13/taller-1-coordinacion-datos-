@@ -10,3 +10,4 @@ __pycache__/
 datos/
 
 config/*.local.json
+/taller2/config/rabbitmq.password.local

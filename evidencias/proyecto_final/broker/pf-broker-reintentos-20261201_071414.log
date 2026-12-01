@@ -1,0 +1,13 @@
+Contraseña de RabbitMQ para el usuario taller: 
+2026-12-01T07:14:26+00:00 | Intento 1 | ID: 376fcf1e-329e-4480-bdda-8cf58c53cfed
+/proyecto/taller2/productor/prueba_reintentos.py:36: DeprecationWarning: BlockingConnection is deprecated and will be removed in Pika 2.0. Use Connection instead, which runs its own IOLoop on a background thread and provides a thread-safe blocking API that does not stall heartbeats on slow message processing. See https://pika.github.io/pika/latest/modules/adapters/thread_safe/
+  with pika.BlockingConnection(parametros) as conexion:
+2026-12-01T07:14:26+00:00 | Fallo: AMQPConnectionError | Reintento en 2s
+2026-12-01T07:14:28+00:00 | Intento 2 | ID: 376fcf1e-329e-4480-bdda-8cf58c53cfed
+2026-12-01T07:14:29+00:00 | Fallo: AMQPConnectionError | Reintento en 4s
+2026-12-01T07:14:33+00:00 | Intento 3 | ID: 376fcf1e-329e-4480-bdda-8cf58c53cfed
+2026-12-01T07:14:33+00:00 | Fallo: AMQPConnectionError | Reintento en 8s
+2026-12-01T07:14:41+00:00 | Intento 4 | ID: 376fcf1e-329e-4480-bdda-8cf58c53cfed
+2026-12-01T07:14:41+00:00 | Fallo: AMQPConnectionError | Reintento en 8s
+2026-12-01T07:14:49+00:00 | Intento 5 | ID: 376fcf1e-329e-4480-bdda-8cf58c53cfed
+2026-12-01T07:14:50+00:00 | Publicación confirmada | ID: 376fcf1e-329e-4480-bdda-8cf58c53cfed

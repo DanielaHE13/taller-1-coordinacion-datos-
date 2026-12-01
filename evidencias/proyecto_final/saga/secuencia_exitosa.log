@@ -1,0 +1,39 @@
+2026-12-01T06:53:37.672601341Z ARRANQUE_SAGA: iniciando configuración
+2026-12-01T06:53:37.673362608Z ARRANQUE_SAGA: contraseña cargada
+2026-12-01T06:53:38.066020387Z ARRANQUE_SAGA: iniciando servidor gRPC
+2026-12-01T06:53:38.088806484Z Servidor Coordinador gRPC iniciado en el puerto 50051...
+2026-12-01T06:53:39.261756094Z [MÉTRICAS] Recibidas del nodo: nodo5
+2026-12-01T06:53:39.261807894Z  -> CPU: 45.5% | Memoria: 60.2% | Estado: OK
+2026-12-01T06:53:49.355919133Z [MÉTRICAS] Recibidas del nodo: nodo5
+2026-12-01T06:53:49.355970386Z  -> CPU: 45.5% | Memoria: 60.2% | Estado: OK
+2026-12-01T06:53:59.478947696Z [MÉTRICAS] Recibidas del nodo: nodo5
+2026-12-01T06:53:59.479012020Z  -> CPU: 45.5% | Memoria: 60.2% | Estado: OK
+2026-12-01T06:54:09.653269473Z [MÉTRICAS] Recibidas del nodo: nodo5
+2026-12-01T06:54:09.653313795Z  -> CPU: 45.5% | Memoria: 60.2% | Estado: OK
+2026-12-01T06:54:19.805803887Z [MÉTRICAS] Recibidas del nodo: nodo5
+2026-12-01T06:54:19.805862475Z  -> CPU: 45.5% | Memoria: 60.2% | Estado: OK
+2026-12-01T06:54:29.899550606Z [MÉTRICAS] Recibidas del nodo: nodo5
+2026-12-01T06:54:29.899615235Z  -> CPU: 45.5% | Memoria: 60.2% | Estado: OK
+2026-12-01T06:54:40.724106448Z [MÉTRICAS] Recibidas del nodo: nodo5
+2026-12-01T06:54:40.724173826Z  -> CPU: 45.5% | Memoria: 60.2% | Estado: OK
+2026-12-01T06:54:51.692591901Z [MÉTRICAS] Recibidas del nodo: nodo5
+2026-12-01T06:54:51.692945517Z  -> CPU: 45.5% | Memoria: 60.2% | Estado: OK
+2026-12-01T06:55:02.673716942Z [MÉTRICAS] Recibidas del nodo: nodo5
+2026-12-01T06:55:02.673836490Z  -> CPU: 45.5% | Memoria: 60.2% | Estado: OK
+2026-12-01T06:55:09.491378788Z Saga: cbd35c90-92b0-4042-a982-6c7fedeec88f
+2026-12-01T06:55:09.697805935Z Paso 1: reserva confirmada para node2.
+2026-12-01T06:55:09.932992864Z Paso 2: asignación verificada en la réplica.
+2026-12-01T06:55:10.048332039Z Paso 3: RabbitMQ confirmó la publicación en allocations.
+2026-12-01T06:55:10.060571449Z Estado persistido: completada
+2026-12-01T06:55:10.071217273Z Saga: cbd35c90-92b0-4042-a982-6c7fedeec88f
+2026-12-01T06:55:10.072042760Z Estado persistido: completada
+2026-12-01T06:55:13.656048511Z [MÉTRICAS] Recibidas del nodo: nodo5
+2026-12-01T06:55:13.656086184Z  -> CPU: 45.5% | Memoria: 60.2% | Estado: OK
+2026-12-01T06:55:24.635701001Z [MÉTRICAS] Recibidas del nodo: nodo5
+2026-12-01T06:55:24.635730231Z  -> CPU: 45.5% | Memoria: 60.2% | Estado: OK
+2026-12-01T06:55:35.610265523Z [MÉTRICAS] Recibidas del nodo: nodo5
+2026-12-01T06:55:35.610311235Z  -> CPU: 45.5% | Memoria: 60.2% | Estado: OK
+2026-12-01T06:55:46.569024516Z [MÉTRICAS] Recibidas del nodo: nodo5
+2026-12-01T06:55:46.569062918Z  -> CPU: 45.5% | Memoria: 60.2% | Estado: OK
+2026-12-01T06:55:57.508428489Z [MÉTRICAS] Recibidas del nodo: nodo5
+2026-12-01T06:55:57.508459102Z  -> CPU: 45.5% | Memoria: 60.2% | Estado: OK

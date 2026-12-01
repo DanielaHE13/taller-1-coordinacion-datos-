@@ -1,0 +1,32 @@
+2026-12-01T07:39:38.979322766Z [MÉTRICAS] Recibidas del nodo: nodo5
+2026-12-01T07:39:38.979605042Z  -> CPU: 0.0% | Memoria: 11.29% | Estado: OK
+2026-12-01T07:39:50.462576510Z [MÉTRICAS] Recibidas del nodo: nodo5
+2026-12-01T07:39:50.462667949Z  -> CPU: 4.65% | Memoria: 11.29% | Estado: OK
+2026-12-01T07:40:01.938025783Z [MÉTRICAS] Recibidas del nodo: nodo5
+2026-12-01T07:40:01.938062410Z  -> CPU: 0.0% | Memoria: 11.29% | Estado: OK
+2026-12-01T07:40:13.421925069Z [MÉTRICAS] Recibidas del nodo: nodo5
+2026-12-01T07:40:13.422054638Z  -> CPU: 2.33% | Memoria: 11.39% | Estado: OK
+2026-12-01T07:40:24.899165760Z [MÉTRICAS] Recibidas del nodo: nodo5
+2026-12-01T07:40:24.899197020Z  -> CPU: 2.33% | Memoria: 11.39% | Estado: OK
+2026-12-01T07:40:28.779897301Z [MÉTRICAS] Recibidas del nodo: nodo1
+2026-12-01T07:40:28.779942293Z  -> CPU: 11.56% | Memoria: 14.41% | Estado: OK
+2026-12-01T07:40:36.392737541Z [MÉTRICAS] Recibidas del nodo: nodo5
+2026-12-01T07:40:36.392782204Z  -> CPU: 0.0% | Memoria: 11.3% | Estado: OK
+2026-12-01T07:40:40.231807769Z [MÉTRICAS] Recibidas del nodo: nodo1
+2026-12-01T07:40:40.231869892Z  -> CPU: 1.39% | Memoria: 14.72% | Estado: OK
+2026-12-01T07:40:47.899997290Z [MÉTRICAS] Recibidas del nodo: nodo5
+2026-12-01T07:40:47.900044331Z  -> CPU: 0.0% | Memoria: 11.3% | Estado: OK
+2026-12-01T07:40:51.725116860Z [MÉTRICAS] Recibidas del nodo: nodo1
+2026-12-01T07:40:51.725187444Z  -> CPU: 0.65% | Memoria: 14.74% | Estado: OK
+2026-12-01T07:40:59.375251201Z [MÉTRICAS] Recibidas del nodo: nodo5
+2026-12-01T07:40:59.375384139Z  -> CPU: 0.0% | Memoria: 11.35% | Estado: OK
+2026-12-01T07:41:03.986901228Z [MÉTRICAS] Recibidas del nodo: nodo1
+2026-12-01T07:41:03.986933315Z  -> CPU: 0.59% | Memoria: 14.75% | Estado: OK
+2026-12-01T07:41:10.859028515Z [MÉTRICAS] Recibidas del nodo: nodo5
+2026-12-01T07:41:10.859247073Z  -> CPU: 2.33% | Memoria: 11.35% | Estado: OK
+2026-12-01T07:41:15.610782770Z [MÉTRICAS] Recibidas del nodo: nodo1
+2026-12-01T07:41:15.610844101Z  -> CPU: 1.15% | Memoria: 14.76% | Estado: OK
+2026-12-01T07:41:22.346160102Z [MÉTRICAS] Recibidas del nodo: nodo5
+2026-12-01T07:41:22.346383547Z  -> CPU: 2.33% | Memoria: 11.35% | Estado: OK
+2026-12-01T07:41:27.201258088Z [MÉTRICAS] Recibidas del nodo: nodo1
+2026-12-01T07:41:27.201350975Z  -> CPU: 3.45% | Memoria: 14.78% | Estado: OK

@@ -1,0 +1,5 @@
+Saga: 4e1937e8-698c-4866-bb2a-e6fb1b0153eb
+Paso 1: reserva confirmada para node2.
+Paso 2: fallo simulado antes de enviar la asignación.
+Compensación: reserva liberada para node2.
+Estado persistido: compensada

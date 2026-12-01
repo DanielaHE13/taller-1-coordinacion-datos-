@@ -5,3 +5,5 @@
 .env.*
 datos/
 evidencias/
+
+config/rabbitmq.password.local

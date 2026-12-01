@@ -1,0 +1,14 @@
+<stdin>:34: DeprecationWarning: BlockingConnection is deprecated and will be removed in Pika 2.0. Use Connection instead, which runs its own IOLoop on a background thread and provides a thread-safe blocking API that does not stall heartbeats on slow message processing. See https://pika.github.io/pika/latest/modules/adapters/thread_safe/
+2026-12-01T07:27:27.462340+00:00 | LLEGADA=1 | par=(1, 'nodo2') | id=244280b5-bf73-43d1-89b0-224c97d5e38b
+2026-12-01T07:27:27.472653+00:00 | LLEGADA=2 | par=(1, 'nodo5') | id=be327602-3620-48e3-8165-c2c318283e3a
+2026-12-01T07:27:27.484943+00:00 | LLEGADA=3 | par=(2, 'nodo2') | id=36703685-dda2-4599-9220-189d6bad5110
+2026-12-01T07:27:27.500199+00:00 | LLEGADA=4 | par=(2, 'nodo5') | id=7148ce86-2f08-4e8a-a810-793e3c4f9090
+2026-12-01T07:27:27.512453+00:00 | LLEGADA=5 | par=(3, 'nodo2') | id=5a10afcd-32be-494b-8150-3076f2c14ed2
+2026-12-01T07:27:27.531427+00:00 | LLEGADA=6 | par=(3, 'nodo5') | id=5782946f-cd8c-4f74-8c12-92f55cf931d9
+2026-12-01T07:27:27.629188+00:00 | PROCESADO=1 | par=(1, 'nodo2') | reloj_receptor=2 | NUEVO | ACK_ENVIADO
+2026-12-01T07:27:27.649692+00:00 | PROCESADO=2 | par=(1, 'nodo5') | reloj_receptor=3 | NUEVO | ACK_ENVIADO
+2026-12-01T07:27:27.680908+00:00 | PROCESADO=3 | par=(2, 'nodo2') | reloj_receptor=4 | NUEVO | ACK_ENVIADO
+2026-12-01T07:27:27.729592+00:00 | PROCESADO=4 | par=(2, 'nodo5') | reloj_receptor=5 | NUEVO | ACK_ENVIADO
+2026-12-01T07:27:27.762778+00:00 | PROCESADO=5 | par=(3, 'nodo2') | reloj_receptor=6 | NUEVO | ACK_ENVIADO
+2026-12-01T07:27:27.793193+00:00 | PROCESADO=6 | par=(3, 'nodo5') | reloj_receptor=7 | NUEVO | ACK_ENVIADO
+2026-12-01T07:27:27.802829+00:00 | ORDEN_LAMPORT_VERIFICADO | lote_cerrado=6 | registros_persistidos=6

@@ -1,0 +1,3 @@
+/app/consumir_metricas.py:162: DeprecationWarning: BlockingConnection is deprecated and will be removed in Pika 2.0. Use Connection instead, which runs its own IOLoop on a background thread and provides a thread-safe blocking API that does not stall heartbeats on slow message processing. See https://pika.github.io/pika/latest/modules/adapters/thread_safe/
+  with pika.BlockingConnection(parametros) as conexion:
+2026-12-01T07:51:27.894696+00:00 | CONSUMIDOR_ACTIVO | cola=metrics | orden=por_ventana_de_1s | ACK=despues_de_commit

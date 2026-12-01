@@ -1,0 +1,47 @@
+{
+  "origen": "nodo2",
+  "nodo2_en_config": {
+    "host": "100.92.63.103",
+    "puerto": 5000
+  },
+  "duracion_real_s": 60.01,
+  "archivo_detalle": "evidencias/proyecto_final/diagnostico_nodo2/monitor_nodo2_20261201T103947847856Z.jsonl",
+  "resultados": {
+    "127.0.0.1:22": {
+      "sondeos_tcp": 30,
+      "fallos_tcp": 0,
+      "consultas_http": 0,
+      "fallos_http": 0
+    },
+    "127.0.0.1:5000": {
+      "sondeos_tcp": 30,
+      "fallos_tcp": 0,
+      "consultas_http": 30,
+      "fallos_http": 0
+    },
+    "127.0.0.1:6379": {
+      "sondeos_tcp": 30,
+      "fallos_tcp": 0,
+      "consultas_http": 0,
+      "fallos_http": 0
+    },
+    "100.92.63.103:22": {
+      "sondeos_tcp": 30,
+      "fallos_tcp": 0,
+      "consultas_http": 0,
+      "fallos_http": 0
+    },
+    "100.92.63.103:5000": {
+      "sondeos_tcp": 30,
+      "fallos_tcp": 0,
+      "consultas_http": 30,
+      "fallos_http": 0
+    },
+    "100.92.63.103:6379": {
+      "sondeos_tcp": 30,
+      "fallos_tcp": 0,
+      "consultas_http": 0,
+      "fallos_http": 0
+    }
+  }
+}
