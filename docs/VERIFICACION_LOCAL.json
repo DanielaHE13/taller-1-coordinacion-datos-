@@ -1,0 +1,23 @@
+{
+  "alcance": "Pruebas locales de la copia organizada; no prueba contra las VMs ni Redis/RabbitMQ reales.",
+  "entorno": "Windows, Python 3.13",
+  "resultados": [
+    {
+      "comando": "python3 -m unittest discover -s pruebas -v",
+      "pruebas": 14,
+      "resultado": "OK"
+    },
+    {
+      "comando": "python3 -m unittest discover -s pruebas/proyecto_final/broker -p 'test_*.py' -v",
+      "pruebas": 16,
+      "resultado": "OK"
+    },
+    {
+      "comando": "python3 -m unittest discover -s pruebas/proyecto_final/saga -p 'test_*.py' -v",
+      "pruebas": 11,
+      "resultado": "OK"
+    }
+  ],
+  "total_pruebas": 41,
+  "sintaxis_python_verificada": 46
+}

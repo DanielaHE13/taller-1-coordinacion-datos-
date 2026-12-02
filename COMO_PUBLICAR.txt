@@ -1,0 +1,37 @@
+PUBLICAR LA ORGANIZACION EN UNA RAMA NUEVA
+
+El ZIP organizado es una copia de revisión. No se modificaron las VMs ni GitHub.
+No extraer sobre carpetas activas con .env, datos o volúmenes.
+
+El parche Organizacion_entrega.patch aplica los cambios, movimientos y eliminación
+selectiva de duplicados sobre el contenido del ZIP revisado de entrega-final.
+Usar una copia limpia para no mezclar cambios locales o credenciales.
+
+Ejemplo desde PowerShell, con Git instalado y el parche en Descargas:
+
+cd "$env:USERPROFILE\Downloads"
+git clone --config core.autocrlf=false --branch entrega-final --single-branch https://github.com/DanielaHE13/taller-1-coordinacion-datos- entrega-revisada-20261202
+cd entrega-revisada-20261202
+git switch -c entrega-final-ordenada
+git apply --check "..\Organizacion_entrega.patch"
+git apply "..\Organizacion_entrega.patch"
+git status --short
+
+Continuar solo si el parche se aplica correctamente. Revisar los cambios:
+
+git add -A
+git diff --cached --stat
+git commit -m "Organizar entrega parcial y consolidar versiones de los nodos"
+git push -u origin entrega-final-ordenada
+
+Aquí git add -A se usa exclusivamente en la copia limpia modificada por el parche;
+no usarlo indiscriminadamente sobre los repositorios de las VMs con datos locales.
+
+La rama entrega-final permanece conservada. Si git apply --check falla, no forzar:
+puede haber cambios nuevos posteriores al ZIP o un origen diferente. Revisarlos
+antes de mezclar. Los archivos nuevos que se hayan subido después de crear el ZIP
+no forman parte de esta revisión, aunque no provoquen un conflicto en el parche.
+
+Alternativa: revisar el ZIP organizado como una carpeta nueva y publicar su contenido
+mediante una copia de trabajo separada, comparando primero los archivos eliminados.
+Copiarlo encima del repositorio viejo sin retirar los duplicados no completa la limpieza.

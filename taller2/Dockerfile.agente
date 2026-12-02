@@ -4,7 +4,7 @@ WORKDIR /app
 ENV PYTHONPATH=/app/generado:/app
 
 RUN python -m pip install --no-cache-dir \
-    grpcio==1.85.3 grpcio-tools==1.85.3
+    grpcio==1.85.3 grpcio-tools==1.85.3 pika==1.5.0
 
 COPY config/telematica.proto config/telematica.proto
 RUN mkdir -p /app/generado && \
@@ -15,5 +15,7 @@ RUN mkdir -p /app/generado && \
 
 COPY productor/agente.py productor/agente.py
 COPY productor/ejecutar_metricas.py productor/ejecutar_metricas.py
+
+COPY productor/broker_metricas.py productor/broker_metricas.py
 
 CMD ["python", "-u", "-m", "productor.ejecutar_metricas"]

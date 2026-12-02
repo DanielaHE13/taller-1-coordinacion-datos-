@@ -1,28 +1,80 @@
-# Evidencias del taller
+# Índice de evidencias
 
-Esta carpeta reúne los archivos seleccionados para documentar los entregables E3, E4 y E5. Cada entregable cuenta con una guía que describe el escenario, la organización de los archivos y los resultados observados.
+- `taller1/`: capturas E3 y registros E4/E5 históricos.
+- `taller2/`: registros anteriores del broker, conservados como antecedentes.
+- `proyecto_final/`: agentes, broker, Saga, Lamport, caos, latencia y perfil Docker.
+- `incidencias/`: intentos fallidos, errores de invocación y archivos vacíos.
+- `registros_generales/`: logs cuyo contexto no se reclasificó como una prueba aprobada.
 
-## Índice
+Las imágenes recibidas corresponden al Taller 1. Faltan las capturas recientes guardadas en Windows.
+No se fabricaron evidencias ni se transformaron los JSON vacíos en resultados válidos.
 
-| Entregable | Evidencia | Guía |
-|---|---|---|
-| E3 | Capturas de conectividad por ping y SSH, y configuración de autenticación SSH. | [Conectividad y SSH](./E3/README.md) |
-| E4 | Registros de elección del coordinador, cambio de líder y recuperación. | [Elección y recuperación](./E4/README.md) |
-| E5 | Estados JSON/CSV, eventos y registros de la prueba de partición y reconciliación. | [Partición y convergencia](./E5/README.md) |
+## Archivos disponibles
 
-## Organización de E5
-
-Los archivos de la prueba de inventario están separados por nodo:
-
-```text
-E5/
-├── nodo1/
-├── nodo2/
-└── nodo3/
-```
-
-Los estados de cada fase se conservan en JSON y CSV; los archivos `.jsonl` contienen eventos locales del servicio y puede haber también registros de consola. Los CSV facilitan la comparación tabular; los JSON incluyen los datos completos de cada captura, incluidos roles, operaciones y hashes.
-
-## Consulta
-
-Empieza por la guía de cada entregable para interpretar la evidencia y sus limitaciones. Para conocer las decisiones de diseño y el alcance de las pruebas, consulta también el [README principal](../README.md).
+- [incidencias/archivos_vacios/nodo1_agente/caos/nodo2_durante_caida_lider.json](incidencias/archivos_vacios/nodo1_agente/caos/nodo2_durante_caida_lider.json)
+- [incidencias/archivos_vacios/nodo1_inventario/caos/redis3_detenido_inventario2.json](incidencias/archivos_vacios/nodo1_inventario/caos/redis3_detenido_inventario2.json)
+- [incidencias/lamport/error_nombre_contenedor_vacio.log](incidencias/lamport/error_nombre_contenedor_vacio.log)
+- [incidencias/saga/exito_20261201_060621.log](incidencias/saga/exito_20261201_060621.log)
+- [proyecto_final/agentes/coordinador_dos_agentes.log](proyecto_final/agentes/coordinador_dos_agentes.log)
+- [proyecto_final/agentes/nodo1_metricas_reales.log](proyecto_final/agentes/nodo1_metricas_reales.log)
+- [proyecto_final/agentes/pf-agente-nodo1_broker.log](proyecto_final/agentes/pf-agente-nodo1_broker.log)
+- [proyecto_final/broker/consumidor_metricas_arranque.log](proyecto_final/broker/consumidor_metricas_arranque.log)
+- [proyecto_final/broker/metricas_dos_agentes.log](proyecto_final/broker/metricas_dos_agentes.log)
+- [proyecto_final/broker/pf-broker-reintentos-20261201_071414.log](proyecto_final/broker/pf-broker-reintentos-20261201_071414.log)
+- [proyecto_final/caos/consulta_nodo2_diagnostico.log](proyecto_final/caos/consulta_nodo2_diagnostico.log)
+- [proyecto_final/caos/inventario1_sin_nodo3.json](proyecto_final/caos/inventario1_sin_nodo3.json)
+- [proyecto_final/caos/inventario2_despues_recuperacion.json](proyecto_final/caos/inventario2_despues_recuperacion.json)
+- [proyecto_final/caos/inventario2_sin_nodo3.json](proyecto_final/caos/inventario2_sin_nodo3.json)
+- [proyecto_final/caos/lectura_sin_redis1_nodo2_20261201T092122457386Z.json](proyecto_final/caos/lectura_sin_redis1_nodo2_20261201T092122457386Z.json)
+- [proyecto_final/caos/nodo1_durante_caida_lider.json](proyecto_final/caos/nodo1_durante_caida_lider.json)
+- [proyecto_final/caos/particion_estado_local_nodo1.json](proyecto_final/caos/particion_estado_local_nodo1.json)
+- [proyecto_final/caos/particion_estado_local_nodo2.json](proyecto_final/caos/particion_estado_local_nodo2.json)
+- [proyecto_final/caos/redis3_detenido_inventario1.json](proyecto_final/caos/redis3_detenido_inventario1.json)
+- [proyecto_final/diagnostico_nodo2/monitor_nodo2_20261201T103947847856Z.jsonl](proyecto_final/diagnostico_nodo2/monitor_nodo2_20261201T103947847856Z.jsonl)
+- [proyecto_final/diagnostico_nodo2/monitor_nodo2_20261201T103947847856Z.resumen.json](proyecto_final/diagnostico_nodo2/monitor_nodo2_20261201T103947847856Z.resumen.json)
+- [proyecto_final/docker/PF_docker_nodo1_antes_20261201T203027_056423.csv](proyecto_final/docker/PF_docker_nodo1_antes_20261201T203027_056423.csv)
+- [proyecto_final/docker/PF_docker_nodo1_antes_20261201T203027_056423.json](proyecto_final/docker/PF_docker_nodo1_antes_20261201T203027_056423.json)
+- [proyecto_final/lamport/consumo_20261201_072726.log](proyecto_final/lamport/consumo_20261201_072726.log)
+- [proyecto_final/latencia/grpc_nodo1_20261201T200924.json](proyecto_final/latencia/grpc_nodo1_20261201T200924.json)
+- [proyecto_final/saga/compensacion_20261201_070221.log](proyecto_final/saga/compensacion_20261201_070221.log)
+- [proyecto_final/saga/exito_20261201_065508.log](proyecto_final/saga/exito_20261201_065508.log)
+- [proyecto_final/saga/secuencia_exitosa.log](proyecto_final/saga/secuencia_exitosa.log)
+- [registros_generales/principal/nodo1_inventario.log](registros_generales/principal/nodo1_inventario.log)
+- [taller1/E3/Imagen1.jpeg](taller1/E3/Imagen1.jpeg)
+- [taller1/E3/Imagen10.jpeg](taller1/E3/Imagen10.jpeg)
+- [taller1/E3/Imagen11.jpeg](taller1/E3/Imagen11.jpeg)
+- [taller1/E3/Imagen2.jpeg](taller1/E3/Imagen2.jpeg)
+- [taller1/E3/Imagen3.jpeg](taller1/E3/Imagen3.jpeg)
+- [taller1/E3/Imagen4.jpeg](taller1/E3/Imagen4.jpeg)
+- [taller1/E3/Imagen5.jpeg](taller1/E3/Imagen5.jpeg)
+- [taller1/E3/Imagen6.jpeg](taller1/E3/Imagen6.jpeg)
+- [taller1/E3/Imagen7.jpeg](taller1/E3/Imagen7.jpeg)
+- [taller1/E3/Imagen8.jpeg](taller1/E3/Imagen8.jpeg)
+- [taller1/E3/Imagen9.jpeg](taller1/E3/Imagen9.jpeg)
+- [taller1/E4/nodo1_e4_coordinada.log](taller1/E4/nodo1_e4_coordinada.log)
+- [taller1/E4/nodo2_e4_coordinada.log](taller1/E4/nodo2_e4_coordinada.log)
+- [taller1/E4/nodo3_e4_coordinada.log](taller1/E4/nodo3_e4_coordinada.log)
+- [taller1/E5/nodo1/E5_antes_20261110T043256_354051.csv](taller1/E5/nodo1/E5_antes_20261110T043256_354051.csv)
+- [taller1/E5/nodo1/E5_antes_20261110T043256_354051.json](taller1/E5/nodo1/E5_antes_20261110T043256_354051.json)
+- [taller1/E5/nodo1/E5_despues_20261110T044649_486978.csv](taller1/E5/nodo1/E5_despues_20261110T044649_486978.csv)
+- [taller1/E5/nodo1/E5_despues_20261110T044649_486978.json](taller1/E5/nodo1/E5_despues_20261110T044649_486978.json)
+- [taller1/E5/nodo1/E5_durante_grupo_20261110T044312_490178.csv](taller1/E5/nodo1/E5_durante_grupo_20261110T044312_490178.csv)
+- [taller1/E5/nodo1/E5_durante_grupo_20261110T044312_490178.json](taller1/E5/nodo1/E5_durante_grupo_20261110T044312_490178.json)
+- [taller1/E5/nodo1/eventos_inventario.jsonl](taller1/E5/nodo1/eventos_inventario.jsonl)
+- [taller1/E5/nodo1/inventario_inicial_20261110T042820_692622.csv](taller1/E5/nodo1/inventario_inicial_20261110T042820_692622.csv)
+- [taller1/E5/nodo1/inventario_inicial_20261110T042820_692622.json](taller1/E5/nodo1/inventario_inicial_20261110T042820_692622.json)
+- [taller1/E5/nodo1/nodo1_inventario_E5_antes_20261110T043256_354051.csv](taller1/E5/nodo1/nodo1_inventario_E5_antes_20261110T043256_354051.csv)
+- [taller1/E5/nodo1/nodo1_inventario_E5_despues_20261110T044649_486978.csv](taller1/E5/nodo1/nodo1_inventario_E5_despues_20261110T044649_486978.csv)
+- [taller1/E5/nodo1/nodo1_inventario_E5_durante_grupo_20261110T044312_490178.csv](taller1/E5/nodo1/nodo1_inventario_E5_durante_grupo_20261110T044312_490178.csv)
+- [taller1/E5/nodo1/nodo1_inventario_inventario_inicial_20261110T042820_692622.csv](taller1/E5/nodo1/nodo1_inventario_inventario_inicial_20261110T042820_692622.csv)
+- [taller1/E5/nodo2/eventos_inventario.jsonl](taller1/E5/nodo2/eventos_inventario.jsonl)
+- [taller1/E5/nodo2/inventario_inicial_20261110T021012_434967.json](taller1/E5/nodo2/inventario_inicial_20261110T021012_434967.json)
+- [taller1/E5/nodo3/E5_durante_aislado_20261110T044137_930156.csv](taller1/E5/nodo3/E5_durante_aislado_20261110T044137_930156.csv)
+- [taller1/E5/nodo3/E5_durante_aislado_20261110T044137_930156.json](taller1/E5/nodo3/E5_durante_aislado_20261110T044137_930156.json)
+- [taller1/E5/nodo3/cierre_20261110T045602_673488.csv](taller1/E5/nodo3/cierre_20261110T045602_673488.csv)
+- [taller1/E5/nodo3/cierre_20261110T045602_673488.json](taller1/E5/nodo3/cierre_20261110T045602_673488.json)
+- [taller1/E5/nodo3/eventos_inventario.jsonl](taller1/E5/nodo3/eventos_inventario.jsonl)
+- [taller1/E5/nodo3/inventario_inicial_20261110T042835_634543.json](taller1/E5/nodo3/inventario_inicial_20261110T042835_634543.json)
+- [taller2/E5/E5_01_Reintentos_broker_detenido.log](taller2/E5/E5_01_Reintentos_broker_detenido.log)
+- [taller2/E5/E5_02_Publicacion_con_broker_disponible.log](taller2/E5/E5_02_Publicacion_con_broker_disponible.log)
+- [taller2/E5/E5_03_Recuperacion_mismo_mensaje.log](taller2/E5/E5_03_Recuperacion_mismo_mensaje.log)
