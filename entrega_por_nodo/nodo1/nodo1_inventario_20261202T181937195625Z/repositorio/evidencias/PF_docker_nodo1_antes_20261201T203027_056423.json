@@ -1,0 +1,341 @@
+{
+  "fase": "PF_docker_nodo1_antes",
+  "hora_utc": "2026-12-01T20:30:26.904053+00:00",
+  "nodos": {
+    "1": {
+      "estado": {
+        "conflictos_detectados": 1,
+        "conflictos_resueltos": 1,
+        "epoca": 69,
+        "inventario_habilitado": true,
+        "journal_hash": "ac26433cdd40d35ec368078ea3a6f25074f0902fa2f5eb2bb138289caa094e19",
+        "lider": 3,
+        "nodo": 1,
+        "operaciones": 9,
+        "rol": "seguidor"
+      },
+      "inventario": {
+        "backend": {
+          "connected_slaves": "0",
+          "master_failover_state": "no-failover",
+          "master_host": "100.98.74.61",
+          "master_last_io_seconds_ago": "0",
+          "master_link_status": "up",
+          "master_port": "6379",
+          "master_repl_offset": "27827187",
+          "master_replid": "ce34953a09223aad9b5ab6eb0135f90ce5f3c8ec",
+          "master_replid2": "828b09a0678c5d2e1a3d1e8c736e8808033dc93f",
+          "master_sync_in_progress": "0",
+          "repl_backlog_active": "1",
+          "repl_backlog_first_byte_offset": "27379968",
+          "repl_backlog_histlen": "447220",
+          "repl_backlog_size": "1048576",
+          "replica_announced": "1",
+          "replica_full_sync_buffer_peak": "0",
+          "replica_full_sync_buffer_size": "0",
+          "role": "slave",
+          "second_repl_offset": "27682202",
+          "slave_priority": "100",
+          "slave_read_only": "1",
+          "slave_read_repl_offset": "27827187",
+          "slave_repl_offset": "27827187"
+        },
+        "inventory": {
+          "node1": {
+            "available": {
+              "bandwidth_mbps": 100,
+              "cpu": 0,
+              "memory_mb": 960
+            },
+            "context": {
+              "1": 0,
+              "2": 1,
+              "3": 3
+            },
+            "frontier": [
+              "0c8f4647-b364-4f02-a448-e4e0ba5e58c3",
+              "9fb86ad1-1161-490b-9c50-5d9d143bcf14"
+            ],
+            "winner_lamport": 6,
+            "winner_node": 2,
+            "winner_operation": "9fb86ad1-1161-490b-9c50-5d9d143bcf14"
+          },
+          "node2": {
+            "available": {
+              "bandwidth_mbps": 100,
+              "cpu": 1,
+              "memory_mb": 1024
+            },
+            "context": {
+              "1": 0,
+              "2": 1,
+              "3": 1
+            },
+            "frontier": [
+              "cbd35c90-92b0-4042-a982-6c7fedeec88f"
+            ],
+            "winner_lamport": 10,
+            "winner_node": 2,
+            "winner_operation": "cbd35c90-92b0-4042-a982-6c7fedeec88f"
+          },
+          "node3": {
+            "available": {
+              "bandwidth_mbps": 100,
+              "cpu": 0,
+              "memory_mb": 1024
+            },
+            "context": {
+              "1": 0,
+              "2": 2,
+              "3": 1
+            },
+            "frontier": [
+              "0c940ad0-7808-4d98-a5fa-997e025ab04f"
+            ],
+            "winner_lamport": 9,
+            "winner_node": 2,
+            "winner_operation": "0c940ad0-7808-4d98-a5fa-997e025ab04f"
+          }
+        },
+        "inventory_hash": "56230ee9b93c22d3768c284816df96071eb298b5b812dcdae1e727a5992ca12a",
+        "node": 1,
+        "source": "local_redis"
+      },
+      "conflictos": {
+        "conflicts": [
+          {
+            "id": "35dbbaf49bbbccf53e88ade2ec7f581db4ba1cb4001e3f948ad2bbc90ee3d6e4",
+            "operations": [
+              "0c8f4647-b364-4f02-a448-e4e0ba5e58c3",
+              "9fb86ad1-1161-490b-9c50-5d9d143bcf14"
+            ],
+            "resolved": true,
+            "resource": "node1",
+            "rule": "max_lamport_then_min_node_id",
+            "winner": "9fb86ad1-1161-490b-9c50-5d9d143bcf14"
+          }
+        ]
+      }
+    },
+    "2": {
+      "estado": {
+        "conflictos_detectados": 1,
+        "conflictos_resueltos": 1,
+        "epoca": 69,
+        "inventario_habilitado": true,
+        "journal_hash": "ac26433cdd40d35ec368078ea3a6f25074f0902fa2f5eb2bb138289caa094e19",
+        "lider": 3,
+        "nodo": 2,
+        "operaciones": 9,
+        "rol": "seguidor"
+      },
+      "inventario": {
+        "backend": {
+          "connected_slaves": "0",
+          "master_failover_state": "no-failover",
+          "master_host": "100.98.74.61",
+          "master_last_io_seconds_ago": "0",
+          "master_link_status": "up",
+          "master_port": "6379",
+          "master_repl_offset": "27827187",
+          "master_replid": "ce34953a09223aad9b5ab6eb0135f90ce5f3c8ec",
+          "master_replid2": "828b09a0678c5d2e1a3d1e8c736e8808033dc93f",
+          "master_sync_in_progress": "0",
+          "repl_backlog_active": "1",
+          "repl_backlog_first_byte_offset": "27058055",
+          "repl_backlog_histlen": "769133",
+          "repl_backlog_size": "1048576",
+          "replica_announced": "1",
+          "replica_full_sync_buffer_peak": "0",
+          "replica_full_sync_buffer_size": "0",
+          "role": "slave",
+          "second_repl_offset": "27682202",
+          "slave_priority": "100",
+          "slave_read_only": "1",
+          "slave_read_repl_offset": "27827187",
+          "slave_repl_offset": "27827187"
+        },
+        "inventory": {
+          "node1": {
+            "available": {
+              "bandwidth_mbps": 100,
+              "cpu": 0,
+              "memory_mb": 960
+            },
+            "context": {
+              "1": 0,
+              "2": 1,
+              "3": 3
+            },
+            "frontier": [
+              "0c8f4647-b364-4f02-a448-e4e0ba5e58c3",
+              "9fb86ad1-1161-490b-9c50-5d9d143bcf14"
+            ],
+            "winner_lamport": 6,
+            "winner_node": 2,
+            "winner_operation": "9fb86ad1-1161-490b-9c50-5d9d143bcf14"
+          },
+          "node2": {
+            "available": {
+              "bandwidth_mbps": 100,
+              "cpu": 1,
+              "memory_mb": 1024
+            },
+            "context": {
+              "1": 0,
+              "2": 1,
+              "3": 1
+            },
+            "frontier": [
+              "cbd35c90-92b0-4042-a982-6c7fedeec88f"
+            ],
+            "winner_lamport": 10,
+            "winner_node": 2,
+            "winner_operation": "cbd35c90-92b0-4042-a982-6c7fedeec88f"
+          },
+          "node3": {
+            "available": {
+              "bandwidth_mbps": 100,
+              "cpu": 0,
+              "memory_mb": 1024
+            },
+            "context": {
+              "1": 0,
+              "2": 2,
+              "3": 1
+            },
+            "frontier": [
+              "0c940ad0-7808-4d98-a5fa-997e025ab04f"
+            ],
+            "winner_lamport": 9,
+            "winner_node": 2,
+            "winner_operation": "0c940ad0-7808-4d98-a5fa-997e025ab04f"
+          }
+        },
+        "inventory_hash": "56230ee9b93c22d3768c284816df96071eb298b5b812dcdae1e727a5992ca12a",
+        "node": 2,
+        "source": "local_redis"
+      },
+      "conflictos": {
+        "conflicts": [
+          {
+            "id": "35dbbaf49bbbccf53e88ade2ec7f581db4ba1cb4001e3f948ad2bbc90ee3d6e4",
+            "operations": [
+              "0c8f4647-b364-4f02-a448-e4e0ba5e58c3",
+              "9fb86ad1-1161-490b-9c50-5d9d143bcf14"
+            ],
+            "resolved": true,
+            "resource": "node1",
+            "rule": "max_lamport_then_min_node_id",
+            "winner": "9fb86ad1-1161-490b-9c50-5d9d143bcf14"
+          }
+        ]
+      }
+    },
+    "3": {
+      "estado": {
+        "conflictos_detectados": 1,
+        "conflictos_resueltos": 1,
+        "epoca": 69,
+        "inventario_habilitado": true,
+        "journal_hash": "ac26433cdd40d35ec368078ea3a6f25074f0902fa2f5eb2bb138289caa094e19",
+        "lider": 3,
+        "nodo": 3,
+        "operaciones": 9,
+        "rol": "líder"
+      },
+      "inventario": {
+        "backend": {
+          "connected_slaves": "2",
+          "master_failover_state": "no-failover",
+          "master_repl_offset": "27827187",
+          "master_replid": "ce34953a09223aad9b5ab6eb0135f90ce5f3c8ec",
+          "master_replid2": "828b09a0678c5d2e1a3d1e8c736e8808033dc93f",
+          "repl_backlog_active": "1",
+          "repl_backlog_first_byte_offset": "27379968",
+          "repl_backlog_histlen": "447220",
+          "repl_backlog_size": "1048576",
+          "role": "master",
+          "second_repl_offset": "27682202",
+          "slave0": "ip=100.101.47.119,port=6379,state=online,offset=27826368,lag=1",
+          "slave1": "ip=100.92.63.103,port=6379,state=online,offset=27827187,lag=1"
+        },
+        "inventory": {
+          "node1": {
+            "available": {
+              "bandwidth_mbps": 100,
+              "cpu": 0,
+              "memory_mb": 960
+            },
+            "context": {
+              "1": 0,
+              "2": 1,
+              "3": 3
+            },
+            "frontier": [
+              "0c8f4647-b364-4f02-a448-e4e0ba5e58c3",
+              "9fb86ad1-1161-490b-9c50-5d9d143bcf14"
+            ],
+            "winner_lamport": 6,
+            "winner_node": 2,
+            "winner_operation": "9fb86ad1-1161-490b-9c50-5d9d143bcf14"
+          },
+          "node2": {
+            "available": {
+              "bandwidth_mbps": 100,
+              "cpu": 1,
+              "memory_mb": 1024
+            },
+            "context": {
+              "1": 0,
+              "2": 1,
+              "3": 1
+            },
+            "frontier": [
+              "cbd35c90-92b0-4042-a982-6c7fedeec88f"
+            ],
+            "winner_lamport": 10,
+            "winner_node": 2,
+            "winner_operation": "cbd35c90-92b0-4042-a982-6c7fedeec88f"
+          },
+          "node3": {
+            "available": {
+              "bandwidth_mbps": 100,
+              "cpu": 0,
+              "memory_mb": 1024
+            },
+            "context": {
+              "1": 0,
+              "2": 2,
+              "3": 1
+            },
+            "frontier": [
+              "0c940ad0-7808-4d98-a5fa-997e025ab04f"
+            ],
+            "winner_lamport": 9,
+            "winner_node": 2,
+            "winner_operation": "0c940ad0-7808-4d98-a5fa-997e025ab04f"
+          }
+        },
+        "inventory_hash": "56230ee9b93c22d3768c284816df96071eb298b5b812dcdae1e727a5992ca12a",
+        "node": 3,
+        "source": "local_redis"
+      },
+      "conflictos": {
+        "conflicts": [
+          {
+            "id": "35dbbaf49bbbccf53e88ade2ec7f581db4ba1cb4001e3f948ad2bbc90ee3d6e4",
+            "operations": [
+              "0c8f4647-b364-4f02-a448-e4e0ba5e58c3",
+              "9fb86ad1-1161-490b-9c50-5d9d143bcf14"
+            ],
+            "resolved": true,
+            "resource": "node1",
+            "rule": "max_lamport_then_min_node_id",
+            "winner": "9fb86ad1-1161-490b-9c50-5d9d143bcf14"
+          }
+        ]
+      }
+    }
+  }
+}

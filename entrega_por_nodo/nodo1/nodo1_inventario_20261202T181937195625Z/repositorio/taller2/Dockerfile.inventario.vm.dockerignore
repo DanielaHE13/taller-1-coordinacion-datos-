@@ -1,0 +1,5 @@
+**
+!coordinador/
+!coordinador/*.py
+!config/
+!config/inventario.example.json

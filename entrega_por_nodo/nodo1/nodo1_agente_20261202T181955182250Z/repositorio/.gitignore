@@ -1,0 +1,13 @@
+*.pem
+*.key
+.ssh/
+
+.env
+config/redis.local.conf
+
+__pycache__/
+*.py[cod]
+datos/
+
+config/*.local.json
+/taller2/config/rabbitmq.password.local

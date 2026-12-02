@@ -1,0 +1,87 @@
+{
+  "backend": {
+    "connected_slaves": "0",
+    "master_failover_state": "no-failover",
+    "master_host": "100.101.47.119",
+    "master_last_io_seconds_ago": "0",
+    "master_link_status": "up",
+    "master_port": "6379",
+    "master_repl_offset": "25378009",
+    "master_replid": "e4837bfc3d558b9163ae0fbc48c7b04423780143",
+    "master_replid2": "0000000000000000000000000000000000000000",
+    "master_sync_in_progress": "0",
+    "repl_backlog_active": "1",
+    "repl_backlog_first_byte_offset": "25323933",
+    "repl_backlog_histlen": "54077",
+    "repl_backlog_size": "1048576",
+    "replica_announced": "1",
+    "replica_full_sync_buffer_peak": "0",
+    "replica_full_sync_buffer_size": "0",
+    "role": "slave",
+    "second_repl_offset": "-1",
+    "slave_priority": "100",
+    "slave_read_only": "1",
+    "slave_read_repl_offset": "25378009",
+    "slave_repl_offset": "25378009"
+  },
+  "inventory": {
+    "node1": {
+      "available": {
+        "bandwidth_mbps": 100,
+        "cpu": 0,
+        "memory_mb": 960
+      },
+      "context": {
+        "1": 0,
+        "2": 1,
+        "3": 3
+      },
+      "frontier": [
+        "0c8f4647-b364-4f02-a448-e4e0ba5e58c3",
+        "9fb86ad1-1161-490b-9c50-5d9d143bcf14"
+      ],
+      "winner_lamport": 6,
+      "winner_node": 2,
+      "winner_operation": "9fb86ad1-1161-490b-9c50-5d9d143bcf14"
+    },
+    "node2": {
+      "available": {
+        "bandwidth_mbps": 100,
+        "cpu": 1,
+        "memory_mb": 1024
+      },
+      "context": {
+        "1": 0,
+        "2": 1,
+        "3": 1
+      },
+      "frontier": [
+        "cbd35c90-92b0-4042-a982-6c7fedeec88f"
+      ],
+      "winner_lamport": 10,
+      "winner_node": 2,
+      "winner_operation": "cbd35c90-92b0-4042-a982-6c7fedeec88f"
+    },
+    "node3": {
+      "available": {
+        "bandwidth_mbps": 100,
+        "cpu": 0,
+        "memory_mb": 1024
+      },
+      "context": {
+        "1": 0,
+        "2": 2,
+        "3": 1
+      },
+      "frontier": [
+        "0c940ad0-7808-4d98-a5fa-997e025ab04f"
+      ],
+      "winner_lamport": 9,
+      "winner_node": 2,
+      "winner_operation": "0c940ad0-7808-4d98-a5fa-997e025ab04f"
+    }
+  },
+  "inventory_hash": "56230ee9b93c22d3768c284816df96071eb298b5b812dcdae1e727a5992ca12a",
+  "node": 2,
+  "source": "local_redis"
+}

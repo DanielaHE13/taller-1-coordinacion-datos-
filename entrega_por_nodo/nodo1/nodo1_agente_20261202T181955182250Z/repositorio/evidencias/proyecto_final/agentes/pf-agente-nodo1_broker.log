@@ -1,0 +1,17 @@
+agente-1  | 2026-12-01T18:27:07.545379641Z 2026-12-01T18:27:07.545088+00:00 | METRICA_EN_CACHE | nodo=nodo1 | id=02bad543-8c8a-455d-939c-6e065b527aa6 | lamport=1
+agente-1  | 2026-12-01T18:27:07.546189575Z [METRICAS_REALES] nodo=nodo1 | CPU=3.4% | Memoria=14.27% | origen=/host/proc
+agente-1  | 2026-12-01T18:27:07.614125388Z [MÉTRICAS] ack=True | msg=Métricas procesadas correctamente por el coordinador.
+agente-1  | 2026-12-01T18:27:08.401866430Z 2026-12-01T18:27:08.401551+00:00 | PUBLICADOR_ACTIVO | nodo=nodo1 | cola=metrics
+agente-1  | 2026-12-01T18:27:08.489296888Z 2026-12-01T18:27:08.488993+00:00 | PUBLICACION_CONFIRMADA | cola=metrics | nodo=nodo1 | id=02bad543-8c8a-455d-939c-6e065b527aa6 | lamport=1
+agente-1  | 2026-12-01T18:27:18.316800153Z 2026-12-01T18:27:18.316406+00:00 | METRICA_EN_CACHE | nodo=nodo1 | id=a81502df-4076-4241-83fe-c3b33ca7327c | lamport=2
+agente-1  | 2026-12-01T18:27:18.316822666Z [METRICAS_REALES] nodo=nodo1 | CPU=0.69% | Memoria=14.09% | origen=/host/proc
+agente-1  | 2026-12-01T18:27:18.355217198Z 2026-12-01T18:27:18.354745+00:00 | PUBLICACION_CONFIRMADA | cola=metrics | nodo=nodo1 | id=a81502df-4076-4241-83fe-c3b33ca7327c | lamport=2
+agente-1  | 2026-12-01T18:27:18.374210093Z [MÉTRICAS] ack=True | msg=Métricas procesadas correctamente por el coordinador.
+agente-1  | 2026-12-01T18:27:28.892366048Z 2026-12-01T18:27:28.892054+00:00 | METRICA_EN_CACHE | nodo=nodo1 | id=e14df384-1121-465e-aee9-d30baa2b8a2b | lamport=3
+agente-1  | 2026-12-01T18:27:28.892383522Z [METRICAS_REALES] nodo=nodo1 | CPU=2.01% | Memoria=14.14% | origen=/host/proc
+agente-1  | 2026-12-01T18:27:28.945722158Z 2026-12-01T18:27:28.945205+00:00 | PUBLICACION_CONFIRMADA | cola=metrics | nodo=nodo1 | id=e14df384-1121-465e-aee9-d30baa2b8a2b | lamport=3
+agente-1  | 2026-12-01T18:27:28.953932162Z [MÉTRICAS] ack=True | msg=Métricas procesadas correctamente por el coordinador.
+agente-1  | 2026-12-01T18:27:39.508810527Z 2026-12-01T18:27:39.508490+00:00 | METRICA_EN_CACHE | nodo=nodo1 | id=476c091c-8458-4cf2-b87a-57e15698f2e1 | lamport=4
+agente-1  | 2026-12-01T18:27:39.509099679Z [METRICAS_REALES] nodo=nodo1 | CPU=1.36% | Memoria=14.16% | origen=/host/proc
+agente-1  | 2026-12-01T18:27:39.550646917Z 2026-12-01T18:27:39.550329+00:00 | PUBLICACION_CONFIRMADA | cola=metrics | nodo=nodo1 | id=476c091c-8458-4cf2-b87a-57e15698f2e1 | lamport=4
+agente-1  | 2026-12-01T18:27:39.575574751Z [MÉTRICAS] ack=True | msg=Métricas procesadas correctamente por el coordinador.

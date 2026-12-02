@@ -1,0 +1,7 @@
+# PF_METRICAS_REALES_V1
+services:
+  agente:
+    environment:
+      METRICAS_PROC: /host/proc
+    volumes:
+      - /proc:/host/proc:ro

@@ -1,0 +1,2 @@
+agente-1  | 2026-12-01T18:06:20.897811032Z [METRICAS_REALES] nodo=nodo1 | CPU=11.56% | Memoria=14.41% | origen=/host/proc
+agente-1  | 2026-12-01T18:06:20.971814760Z [MÉTRICAS] ack=True | msg=Métricas procesadas correctamente por el coordinador.

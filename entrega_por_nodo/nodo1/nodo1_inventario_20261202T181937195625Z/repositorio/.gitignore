@@ -1,0 +1,10 @@
+*.pem
+*.key
+.ssh/
+
+.env
+config/redis.local.conf
+/.env
+/config/redis.local.conf
+/config/redis.docker.local.conf
+/config/docker-vm.local.env

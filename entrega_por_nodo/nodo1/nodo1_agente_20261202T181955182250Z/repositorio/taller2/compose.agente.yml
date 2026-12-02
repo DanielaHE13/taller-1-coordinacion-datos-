@@ -1,0 +1,17 @@
+services:
+  agente:
+    image: pf-agente:1
+    build:
+      context: .
+      dockerfile: Dockerfile.agente
+    restart: unless-stopped
+    environment:
+      COORDINADOR_HOST: "100.92.63.103"
+      NODE_ID: "nodo1"
+    command:
+      - python
+      - -u
+      - -m
+      - productor.ejecutar_metricas
+      - --intervalo
+      - "10"

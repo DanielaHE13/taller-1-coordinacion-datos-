@@ -1,0 +1,15 @@
+# PF_METRICAS_BROKER_V1
+services:
+  agente:
+    environment:
+      RABBITMQ_HOST: "100.125.242.122"
+      AGENTE_METRICAS_DB: /app/datos/metricas_agente.sqlite3
+    volumes:
+      - metricas_agente_datos:/app/datos
+    secrets:
+      - rabbitmq_password
+volumes:
+  metricas_agente_datos:
+secrets:
+  rabbitmq_password:
+    file: ./config/rabbitmq.password.local

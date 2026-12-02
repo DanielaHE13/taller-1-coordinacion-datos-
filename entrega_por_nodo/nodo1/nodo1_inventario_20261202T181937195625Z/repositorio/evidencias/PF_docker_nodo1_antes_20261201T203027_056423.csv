@@ -1,0 +1,10 @@
+﻿fase,nodo,rol,lider,epoca,recurso,cpu,memory_mb,bandwidth_mbps,vector,inventory_hash,journal_hash,conflictos_detectados,conflictos_resueltos
+PF_docker_nodo1_antes,1,seguidor,3,69,node1,0,960,100,"{""1"": 0, ""2"": 1, ""3"": 3}",56230ee9b93c22d3768c284816df96071eb298b5b812dcdae1e727a5992ca12a,ac26433cdd40d35ec368078ea3a6f25074f0902fa2f5eb2bb138289caa094e19,1,1
+PF_docker_nodo1_antes,1,seguidor,3,69,node2,1,1024,100,"{""1"": 0, ""2"": 1, ""3"": 1}",56230ee9b93c22d3768c284816df96071eb298b5b812dcdae1e727a5992ca12a,ac26433cdd40d35ec368078ea3a6f25074f0902fa2f5eb2bb138289caa094e19,1,1
+PF_docker_nodo1_antes,1,seguidor,3,69,node3,0,1024,100,"{""1"": 0, ""2"": 2, ""3"": 1}",56230ee9b93c22d3768c284816df96071eb298b5b812dcdae1e727a5992ca12a,ac26433cdd40d35ec368078ea3a6f25074f0902fa2f5eb2bb138289caa094e19,1,1
+PF_docker_nodo1_antes,2,seguidor,3,69,node1,0,960,100,"{""1"": 0, ""2"": 1, ""3"": 3}",56230ee9b93c22d3768c284816df96071eb298b5b812dcdae1e727a5992ca12a,ac26433cdd40d35ec368078ea3a6f25074f0902fa2f5eb2bb138289caa094e19,1,1
+PF_docker_nodo1_antes,2,seguidor,3,69,node2,1,1024,100,"{""1"": 0, ""2"": 1, ""3"": 1}",56230ee9b93c22d3768c284816df96071eb298b5b812dcdae1e727a5992ca12a,ac26433cdd40d35ec368078ea3a6f25074f0902fa2f5eb2bb138289caa094e19,1,1
+PF_docker_nodo1_antes,2,seguidor,3,69,node3,0,1024,100,"{""1"": 0, ""2"": 2, ""3"": 1}",56230ee9b93c22d3768c284816df96071eb298b5b812dcdae1e727a5992ca12a,ac26433cdd40d35ec368078ea3a6f25074f0902fa2f5eb2bb138289caa094e19,1,1
+PF_docker_nodo1_antes,3,líder,3,69,node1,0,960,100,"{""1"": 0, ""2"": 1, ""3"": 3}",56230ee9b93c22d3768c284816df96071eb298b5b812dcdae1e727a5992ca12a,ac26433cdd40d35ec368078ea3a6f25074f0902fa2f5eb2bb138289caa094e19,1,1
+PF_docker_nodo1_antes,3,líder,3,69,node2,1,1024,100,"{""1"": 0, ""2"": 1, ""3"": 1}",56230ee9b93c22d3768c284816df96071eb298b5b812dcdae1e727a5992ca12a,ac26433cdd40d35ec368078ea3a6f25074f0902fa2f5eb2bb138289caa094e19,1,1
+PF_docker_nodo1_antes,3,líder,3,69,node3,0,1024,100,"{""1"": 0, ""2"": 2, ""3"": 1}",56230ee9b93c22d3768c284816df96071eb298b5b812dcdae1e727a5992ca12a,ac26433cdd40d35ec368078ea3a6f25074f0902fa2f5eb2bb138289caa094e19,1,1

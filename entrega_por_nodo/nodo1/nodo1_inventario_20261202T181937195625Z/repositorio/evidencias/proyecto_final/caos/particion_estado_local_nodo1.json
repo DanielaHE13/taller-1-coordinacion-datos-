@@ -1,0 +1,11 @@
+{
+  "conflictos_detectados": 1,
+  "conflictos_resueltos": 1,
+  "epoca": 61,
+  "inventario_habilitado": true,
+  "journal_hash": "ac26433cdd40d35ec368078ea3a6f25074f0902fa2f5eb2bb138289caa094e19",
+  "lider": 2,
+  "nodo": 1,
+  "operaciones": 9,
+  "rol": "seguidor"
+}
