@@ -1,0 +1,2088 @@
+[
+  {
+    "origen_zip": ".gitignore",
+    "origen": "principal",
+    "sha256": "7e5fe2fa5105437d565517b2ee24a76da2a27bfb78f870c4076771295d153048",
+    "destino": "archivo/versiones_anteriores/principal/.gitignore.original.txt",
+    "decision": "variante original archivada; no usada como codigo activo"
+  },
+  {
+    "origen_zip": "PF_diagnosticar_nodo2.py",
+    "origen": "principal",
+    "sha256": "03299a6dd04034164303809f9436eefa825aedd4e7747445a2a98aa0ed39c96a",
+    "destino": "PF_diagnosticar_nodo2.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "PF_exportar_entrega.py",
+    "origen": "principal",
+    "sha256": "a3e68f70021c01e2c7f992feea10d935cd9039a07dbdf29fa0ac1a8d48b227dc",
+    "destino": "PF_exportar_entrega.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "PF_instalar_consumidor_metricas.py",
+    "origen": "principal",
+    "sha256": "cef60214ec2d909f11127cd35fe66589176b7489b9cf03a51d65d9a49a6584ef",
+    "destino": "PF_instalar_consumidor_metricas.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "PF_instalar_lider_dinamico.py",
+    "origen": "principal",
+    "sha256": "91f4fc28646b8c1012ba5a2ba3b2cbe3f1f5a77c0a4e8abc739ee7908b9bbfd5",
+    "destino": "PF_instalar_lider_dinamico.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "PF_preparar_inventario_docker.py",
+    "origen": "principal",
+    "sha256": "71db624eb56dcbc64acfb9def0c3d1f08886c83c0b10195bbb9c245f7d4721a6",
+    "destino": "PF_preparar_inventario_docker.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "PF_prueba_lamport.py",
+    "origen": "principal",
+    "sha256": "4f7b387027d2f7c848d62c7953a4eb20f17d6f695f0ddfeb8a987213e866cd72",
+    "destino": "PF_prueba_lamport.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "README.md",
+    "origen": "principal",
+    "sha256": "53971146abd6938869ff3c46a634aff1c4e72161b59966dc10084672262931d7",
+    "destino": "archivo/versiones_anteriores/principal/README.md.original.txt",
+    "decision": "variante original archivada; no usada como codigo activo"
+  },
+  {
+    "origen_zip": "agentes/README.md",
+    "origen": "principal",
+    "sha256": "9a48ae6b72d3c6faa4fd71e58870b88520f00904d3f25f4c87ac14dc685861f5",
+    "destino": "agentes/README.md",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "agentes/__init__.py",
+    "origen": "principal",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "destino": "agentes/__init__.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "agentes/cliente.py",
+    "origen": "principal",
+    "sha256": "fb67fb40312820fb17fd71f214f32eb19d921221c3c86964b31e68ebc65087f8",
+    "destino": "agentes/cliente.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "config/inventario.example.json",
+    "origen": "principal",
+    "sha256": "415c11d490bbb56a670e283a642e8432c2f0f98548d9e036d1dda8aa5b0c77a3",
+    "destino": "config/inventario.example.json",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "coordinador/README.md",
+    "origen": "principal",
+    "sha256": "f4427d783843d357599dd2ec7bc1ff090267a421c7972d6acba71f84d4ce3045",
+    "destino": "coordinador/README.md",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "coordinador/__init__.py",
+    "origen": "principal",
+    "sha256": "3ef02fa50cf13e62981e641337443e9d31aa09d74b7adf6a61a86d83959541d2",
+    "destino": "coordinador/__init__.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "coordinador/bitacora.py",
+    "origen": "principal",
+    "sha256": "45939656888d57fd01f8ee880bf918a635f85f118d6a70d8813c55f11b6d460a",
+    "destino": "coordinador/bitacora.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "coordinador/motor.py",
+    "origen": "principal",
+    "sha256": "06f8d6d903524473f28a7d0bc342d1bd8f9a4e10020b9242d07d2529789fdaa5",
+    "destino": "coordinador/motor.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "coordinador/nodo.py",
+    "origen": "principal",
+    "sha256": "58e05ea376da95a9b42bdfbeb13674916458faedf1556018f76005fbf0574467",
+    "destino": "coordinador/nodo.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "coordinador/nodos.json",
+    "origen": "principal",
+    "sha256": "258b0865deed401eb6e91295aa6aae4e2a4e0866344b1e23575a8657be508483",
+    "destino": "coordinador/nodos.json",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "coordinador/redis_inventario.py",
+    "origen": "principal",
+    "sha256": "8cbf415a004fa478c75d9985940bf2c552df39c0dcc5db2cec39abf58ef9121f",
+    "destino": "coordinador/redis_inventario.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "coordinador/versiones.py",
+    "origen": "principal",
+    "sha256": "d82f9125861ae9c5d0c4786335a1de35fc9d1f4f1cf36306bd2d8f15af857b17",
+    "destino": "coordinador/versiones.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "evidencias/E3/Imagen1.jpeg",
+    "origen": "principal",
+    "sha256": "311106cdc2dc0960811c9276656f1c4ec810402139a9c44f1b6c6785f3001050",
+    "destino": "evidencias/taller1/E3/Imagen1.jpeg",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/E3/Imagen10.jpeg",
+    "origen": "principal",
+    "sha256": "9453874f85aa613d03c2aefbabc3602e0b38fefe363d51224dd219068c3e8fd5",
+    "destino": "evidencias/taller1/E3/Imagen10.jpeg",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/E3/Imagen11.jpeg",
+    "origen": "principal",
+    "sha256": "407d812b5d35e32d565606eebb030f282965c13d0eb3ccf71d383d1a40435d95",
+    "destino": "evidencias/taller1/E3/Imagen11.jpeg",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/E3/Imagen2.jpeg",
+    "origen": "principal",
+    "sha256": "2d38f463dac5d8870fd6de9230b9b235c899f2dc3c06028ee46e3e5c61f1c0de",
+    "destino": "evidencias/taller1/E3/Imagen2.jpeg",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/E3/Imagen3.jpeg",
+    "origen": "principal",
+    "sha256": "0aa3e09054f85b730d8ed5fe519dff6ff6082f255441bdba95cb81081e6667bd",
+    "destino": "evidencias/taller1/E3/Imagen3.jpeg",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/E3/Imagen4.jpeg",
+    "origen": "principal",
+    "sha256": "8e386ecb5d04dccf563978dc7b5862c2f0872dae5d0c7a523810b3b5bca5ccfe",
+    "destino": "evidencias/taller1/E3/Imagen4.jpeg",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/E3/Imagen5.jpeg",
+    "origen": "principal",
+    "sha256": "8be8b36f30d453c9deed8ad3ad4caa1139368ac41439fe14113c81fe7cb8abb0",
+    "destino": "evidencias/taller1/E3/Imagen5.jpeg",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/E3/Imagen6.jpeg",
+    "origen": "principal",
+    "sha256": "d4633523f66298300816e1880cf36243f80eeec7903210f9e660dd99cf6dd323",
+    "destino": "evidencias/taller1/E3/Imagen6.jpeg",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/E3/Imagen7.jpeg",
+    "origen": "principal",
+    "sha256": "99e5341cbd94b24464981cb0874ac9a23520f420c7ff68081c56bca62495f423",
+    "destino": "evidencias/taller1/E3/Imagen7.jpeg",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/E3/Imagen8.jpeg",
+    "origen": "principal",
+    "sha256": "c168067802c5e1506b3ab0092ab008b2fbea5697811d89fb5b089957944d0f31",
+    "destino": "evidencias/taller1/E3/Imagen8.jpeg",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/E3/Imagen9.jpeg",
+    "origen": "principal",
+    "sha256": "96951d82c4211d2cc80f5f7ff718b1249aa2673a7a0c8fb92cdc6db217e0916d",
+    "destino": "evidencias/taller1/E3/Imagen9.jpeg",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/E3/README.md",
+    "origen": "principal",
+    "sha256": "29d0d542ebd4f506fa2e5c043e2aeda0ababeaa7fa671b11dd7b1bc1bf4bf40a",
+    "destino": "archivo/versiones_anteriores/principal/evidencias/E3/README.md.original.txt",
+    "decision": "variante original archivada; no usada como codigo activo"
+  },
+  {
+    "origen_zip": "evidencias/E4/README.md",
+    "origen": "principal",
+    "sha256": "cab1ad9e4805e54f046af248a58e2130cd3a5454e85563b53d3e222256f5a036",
+    "destino": "archivo/versiones_anteriores/principal/evidencias/E4/README.md.original.txt",
+    "decision": "variante original archivada; no usada como codigo activo"
+  },
+  {
+    "origen_zip": "evidencias/E4/nodo1_e4_coordinada.log",
+    "origen": "principal",
+    "sha256": "d9198b63d303e83805fc9d3eb9ee88eda858f7ca339fff5033c1e50966ebca93",
+    "destino": "evidencias/taller1/E4/nodo1_e4_coordinada.log",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/E4/nodo2_e4_coordinada.log",
+    "origen": "principal",
+    "sha256": "4ee86f97de929b6f58f3da99b7329b97a96b5efb73134ba6ed3cc18d1ebaf118",
+    "destino": "evidencias/taller1/E4/nodo2_e4_coordinada.log",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/E4/nodo3_e4_coordinada.log",
+    "origen": "principal",
+    "sha256": "a0ad2f90b4bb4f104643c80741e26a4b76c7de3197dbfc33b9697002976aca32",
+    "destino": "evidencias/taller1/E4/nodo3_e4_coordinada.log",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/E5/README.md",
+    "origen": "principal",
+    "sha256": "503c90821116c12b86a18be3bf0ea046c10279474f48e948e7f7b2d8585d86da",
+    "destino": "archivo/versiones_anteriores/principal/evidencias/E5/README.md.original.txt",
+    "decision": "variante original archivada; no usada como codigo activo"
+  },
+  {
+    "origen_zip": "evidencias/E5/nodo1/E5_antes_20261110T043256_354051.csv",
+    "origen": "principal",
+    "sha256": "22a36d06f5e2a3e3b2bec2689fab92e4ceef3a2ed95111ecc0678242480ef9f3",
+    "destino": "evidencias/taller1/E5/nodo1/E5_antes_20261110T043256_354051.csv",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/E5/nodo1/E5_antes_20261110T043256_354051.json",
+    "origen": "principal",
+    "sha256": "9b5622ce3db57b30c78c05327acb3c5ef9a0dcf4ff6b3ca19d3157b846e678fc",
+    "destino": "evidencias/taller1/E5/nodo1/E5_antes_20261110T043256_354051.json",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/E5/nodo1/E5_despues_20261110T044649_486978.csv",
+    "origen": "principal",
+    "sha256": "009cebe66f8bfa4e0312394f31b7bc7893ea7d93d21b1a716ece0501e6701eaa",
+    "destino": "evidencias/taller1/E5/nodo1/E5_despues_20261110T044649_486978.csv",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/E5/nodo1/E5_despues_20261110T044649_486978.json",
+    "origen": "principal",
+    "sha256": "cef3aa4ce15db503fbb83bd4746dcc6a697e2550f720776e9c08072789c3d876",
+    "destino": "evidencias/taller1/E5/nodo1/E5_despues_20261110T044649_486978.json",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/E5/nodo1/E5_durante_grupo_20261110T044312_490178.csv",
+    "origen": "principal",
+    "sha256": "61b4e7520981fadd76514825a59bc63783fb3b7675668227045d2e13b255cc61",
+    "destino": "evidencias/taller1/E5/nodo1/E5_durante_grupo_20261110T044312_490178.csv",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/E5/nodo1/E5_durante_grupo_20261110T044312_490178.json",
+    "origen": "principal",
+    "sha256": "370306f0b9f3e1960c836bb0cd4b76b3745332acf51c80a2bd74aa7db318465a",
+    "destino": "evidencias/taller1/E5/nodo1/E5_durante_grupo_20261110T044312_490178.json",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/E5/nodo1/eventos_inventario.jsonl",
+    "origen": "principal",
+    "sha256": "2fae0d9b4243f9493f665928e5fbe017a8fcb0f590b2302f188829551e0b9e72",
+    "destino": "evidencias/taller1/E5/nodo1/eventos_inventario.jsonl",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/E5/nodo1/inventario_inicial_20261110T042820_692622.csv",
+    "origen": "principal",
+    "sha256": "447c1a500fd015805dea48205f35260e5a2aa6556bc3368c1f384212d870268e",
+    "destino": "evidencias/taller1/E5/nodo1/inventario_inicial_20261110T042820_692622.csv",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/E5/nodo1/inventario_inicial_20261110T042820_692622.json",
+    "origen": "principal",
+    "sha256": "e67113c4c191a7f9a5be6b2c05947625d4a0d7d75da4a158418125a4414ef1ff",
+    "destino": "evidencias/taller1/E5/nodo1/inventario_inicial_20261110T042820_692622.json",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/E5/nodo1/nodo1_inventario.log",
+    "origen": "principal",
+    "sha256": "2fae0d9b4243f9493f665928e5fbe017a8fcb0f590b2302f188829551e0b9e72",
+    "destino": "evidencias/taller1/E5/nodo1/eventos_inventario.jsonl",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "evidencias/E5/nodo2/eventos_inventario.jsonl",
+    "origen": "principal",
+    "sha256": "4e7cc281b74d925c5e34953194659f711f32dd870af9a91aec1f70f0d5c8fa53",
+    "destino": "evidencias/taller1/E5/nodo2/eventos_inventario.jsonl",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/E5/nodo2/inventario_inicial_20261110T021012_434967.csv",
+    "origen": "principal",
+    "sha256": "447c1a500fd015805dea48205f35260e5a2aa6556bc3368c1f384212d870268e",
+    "destino": "evidencias/taller1/E5/nodo1/inventario_inicial_20261110T042820_692622.csv",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "evidencias/E5/nodo2/inventario_inicial_20261110T021012_434967.json",
+    "origen": "principal",
+    "sha256": "6ad4019dd48b7028f60fa43877a6506a60e6b8325a5e6a673f9a491e1a9be239",
+    "destino": "evidencias/taller1/E5/nodo2/inventario_inicial_20261110T021012_434967.json",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/E5/nodo3/E5_durante_aislado_20261110T044137_930156.csv",
+    "origen": "principal",
+    "sha256": "e3068f3670f138dcabc9d7ff6d08a9a78a56c2bdcf58b01703633da832aa54cc",
+    "destino": "evidencias/taller1/E5/nodo3/E5_durante_aislado_20261110T044137_930156.csv",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/E5/nodo3/E5_durante_aislado_20261110T044137_930156.json",
+    "origen": "principal",
+    "sha256": "5f699460648013f531c1050bb26c52b2cb53fc6ddc70459e151154d9f033c849",
+    "destino": "evidencias/taller1/E5/nodo3/E5_durante_aislado_20261110T044137_930156.json",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/E5/nodo3/cierre_20261110T045602_673488.csv",
+    "origen": "principal",
+    "sha256": "c025071e784e67ff0c487551fa01e74114fbf8f213583ee6ce1f46f846c41ddb",
+    "destino": "evidencias/taller1/E5/nodo3/cierre_20261110T045602_673488.csv",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/E5/nodo3/cierre_20261110T045602_673488.json",
+    "origen": "principal",
+    "sha256": "701887e199f070bfced25ea042a1bd37f95f3ae4d254ca1d1ef7c2c4f530e4ae",
+    "destino": "evidencias/taller1/E5/nodo3/cierre_20261110T045602_673488.json",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/E5/nodo3/eventos_inventario.jsonl",
+    "origen": "principal",
+    "sha256": "4042f8f290eb86d2ed0633bc35a4fc47d828491976eb96525f06a673016a563e",
+    "destino": "evidencias/taller1/E5/nodo3/eventos_inventario.jsonl",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/E5/nodo3/inventario_inicial_20261110T042835_634543.csv",
+    "origen": "principal",
+    "sha256": "447c1a500fd015805dea48205f35260e5a2aa6556bc3368c1f384212d870268e",
+    "destino": "evidencias/taller1/E5/nodo1/inventario_inicial_20261110T042820_692622.csv",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "evidencias/E5/nodo3/inventario_inicial_20261110T042835_634543.json",
+    "origen": "principal",
+    "sha256": "c1c14e54ec0a7f7cc0cc3beac0d8ce9f86a7d0d46c212cb3145ee46eb9316e69",
+    "destino": "evidencias/taller1/E5/nodo3/inventario_inicial_20261110T042835_634543.json",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/README.md",
+    "origen": "principal",
+    "sha256": "5926c20a4cbd2ffa392dbcdc1060701c76952655be1fddd458f2f8446cb8bb4d",
+    "destino": "archivo/versiones_anteriores/principal/evidencias/README.md.original.txt",
+    "decision": "variante original archivada; no usada como codigo activo"
+  },
+  {
+    "origen_zip": "evidencias/proyecto_final/agentes/coordinador_dos_agentes.log",
+    "origen": "principal",
+    "sha256": "1a699359e8eb8bc2c6095798d6bd6c312591b494a53f21977a06587411c7cbf3",
+    "destino": "evidencias/proyecto_final/agentes/coordinador_dos_agentes.log",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/proyecto_final/broker/consumidor_metricas_arranque.log",
+    "origen": "principal",
+    "sha256": "5beec8e38a43822257a6cebcaa71530293aac35f9d85156a58ad0cc5dd1db259",
+    "destino": "evidencias/proyecto_final/broker/consumidor_metricas_arranque.log",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/proyecto_final/broker/metricas_dos_agentes.log",
+    "origen": "principal",
+    "sha256": "cef185d445d089c5cf2cc906f31d0a7e4250899a47d32a1932923a63e83341e9",
+    "destino": "evidencias/proyecto_final/broker/metricas_dos_agentes.log",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/proyecto_final/broker/pf-broker-reintentos-20261201_071414.log",
+    "origen": "principal",
+    "sha256": "1bc5d409f8fc2a3785f7d2598743477e4c5ffb9a58ddd19394071b5e1e37004c",
+    "destino": "evidencias/proyecto_final/broker/pf-broker-reintentos-20261201_071414.log",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/proyecto_final/caos/lectura_sin_redis1_nodo2_20261201T092122457386Z.json",
+    "origen": "principal",
+    "sha256": "79f29ea3aeae0d3a22a00acd829d104b9b4be950fc2ed04209c6f70b866c4669",
+    "destino": "evidencias/proyecto_final/caos/lectura_sin_redis1_nodo2_20261201T092122457386Z.json",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/proyecto_final/caos/particion_estado_local_nodo2.json",
+    "origen": "principal",
+    "sha256": "105efc31d4803c7c66ad34dc3a276b7d1facda8c2562651b662a391b156259a8",
+    "destino": "evidencias/proyecto_final/caos/particion_estado_local_nodo2.json",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/proyecto_final/diagnostico_nodo2/monitor_nodo2_20261201T103947847856Z.jsonl",
+    "origen": "principal",
+    "sha256": "5c3e4e1392621bfad1cc610356c11cf3896f9908974f6278f4df3c3b4b83968e",
+    "destino": "evidencias/proyecto_final/diagnostico_nodo2/monitor_nodo2_20261201T103947847856Z.jsonl",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/proyecto_final/diagnostico_nodo2/monitor_nodo2_20261201T103947847856Z.resumen.json",
+    "origen": "principal",
+    "sha256": "d583fdf2f20cfa7101a575cdf65890c4dffcae2330245ff0e252b5dc82d2399b",
+    "destino": "evidencias/proyecto_final/diagnostico_nodo2/monitor_nodo2_20261201T103947847856Z.resumen.json",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/proyecto_final/lamport/.log",
+    "origen": "principal",
+    "sha256": "c612eeb5973a1668fd81ea97c50828c4f441f34661425444b96b77fb19a05ea4",
+    "destino": "evidencias/incidencias/lamport/error_nombre_contenedor_vacio.log",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/proyecto_final/lamport/consumo_20261201_072726.log",
+    "origen": "principal",
+    "sha256": "7ed54de0ac729c8f94cfd3d59df02a47a9c483525530a69be85c24611799dc4d",
+    "destino": "evidencias/proyecto_final/lamport/consumo_20261201_072726.log",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/proyecto_final/saga/compensacion_20261201_070221.log",
+    "origen": "principal",
+    "sha256": "8ebcec9bcd3b23fb850dfcaf402bba464a521e2c3508bc043d4df769430a2f65",
+    "destino": "evidencias/proyecto_final/saga/compensacion_20261201_070221.log",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/proyecto_final/saga/exito_20261201_060621.log",
+    "origen": "principal",
+    "sha256": "dbf5a707756d487d9ab47d69b6822e384bb7635e38d14e738c63bdbda6387f00",
+    "destino": "evidencias/incidencias/saga/exito_20261201_060621.log",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/proyecto_final/saga/exito_20261201_065508.log",
+    "origen": "principal",
+    "sha256": "e4ae508f65327b8679fbc6ea83a5d4a95ab2b46d33de1c87df461a4b4f4c0060",
+    "destino": "evidencias/proyecto_final/saga/exito_20261201_065508.log",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "evidencias/proyecto_final/saga/secuencia_exitosa.log",
+    "origen": "principal",
+    "sha256": "b953b2830c02c6e4d317b008c10791cac66bd9a39b6723c8cace33a98c5deb53",
+    "destino": "evidencias/proyecto_final/saga/secuencia_exitosa.log",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "informe/README.md",
+    "origen": "principal",
+    "sha256": "1e84d97ea0848fb938dc249b535808fba41e96c2f1da725cd3183b731a05105b",
+    "destino": "archivo/versiones_anteriores/principal/informe/README.md.original.txt",
+    "decision": "variante original archivada; no usada como codigo activo"
+  },
+  {
+    "origen_zip": "logs/README.md",
+    "origen": "principal",
+    "sha256": "7ecb16e8e2b2c286a5a425aa949c01b342c43eaf2bc945b8755970ae6a5d9eb8",
+    "destino": "archivo/versiones_anteriores/principal/logs/README.md.original.txt",
+    "decision": "variante original archivada; no usada como codigo activo"
+  },
+  {
+    "origen_zip": "logs/nodo1_inventario.log",
+    "origen": "principal",
+    "sha256": "de6601fc63713bb280922d8768ad6a37f95e88248a471598bc159c883e4f696b",
+    "destino": "evidencias/registros_generales/principal/nodo1_inventario.log",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "pruebas/__init__.py",
+    "origen": "principal",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "destino": "pruebas/__init__.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "pruebas/apoyo.py",
+    "origen": "principal",
+    "sha256": "ba827aeae33236b60615465487340653ebad8bb39991932405aef64a44dc90df",
+    "destino": "pruebas/apoyo.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "pruebas/proyecto_final/broker/test_consumidor_metricas.py",
+    "origen": "principal",
+    "sha256": "a43151d94b549b0fa1f32662abfc9fab26dc0b3b80803591e50f392544d09de9",
+    "destino": "pruebas/proyecto_final/broker/test_consumidor_metricas.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "pruebas/proyecto_final/saga/probar_exito.py",
+    "origen": "principal",
+    "sha256": "b92484b76f5837c1cc99a84c37bfaecaa1abd964654d02c27b8770d7956dfcdf",
+    "destino": "pruebas/proyecto_final/saga/probar_exito.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "pruebas/proyecto_final/saga/test_descubrimiento.py",
+    "origen": "principal",
+    "sha256": "ab9f757891378c466086ce2afecfcde11ed4994709c36362bd81995f29f2e584",
+    "destino": "pruebas/proyecto_final/saga/test_descubrimiento.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "pruebas/proyecto_final/saga/verificar_destinos.py",
+    "origen": "principal",
+    "sha256": "e83fe84cdf0f698989a1ddbbd12ad0c8f176a35632898d3d8b04a277fb5b6289",
+    "destino": "pruebas/proyecto_final/saga/verificar_destinos.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "pruebas/test_cluster.py",
+    "origen": "principal",
+    "sha256": "dcadc554fe8b734013f7112366bc7909ba9805487ba4a09602bac9f2564eacbf",
+    "destino": "pruebas/test_cluster.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "pruebas/test_compatibilidad.py",
+    "origen": "principal",
+    "sha256": "2ec28f6234e8b37f3ed4d4cb3f967269103da5ca92111963e8cd576942b5ec2f",
+    "destino": "pruebas/test_compatibilidad.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "pruebas/test_regresion.py",
+    "origen": "principal",
+    "sha256": "86de93f141bfe11167c28cc2b6adca90c2fddb55a25a7f324a4b4fea28a4ad1c",
+    "destino": "pruebas/test_regresion.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "pruebas/test_versiones.py",
+    "origen": "principal",
+    "sha256": "fe7feb4ce6c831f832ea427fa821d5d5f178ea83eef9b97731a1faac930db66f",
+    "destino": "pruebas/test_versiones.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "scripts/capturar_estado.py",
+    "origen": "principal",
+    "sha256": "b06134abfcbe51713b71929b4343a4e966a507ec0f6aab6bb065b2de3d1ad5ef",
+    "destino": "scripts/capturar_estado.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "scripts/iniciar_inventario.sh",
+    "origen": "principal",
+    "sha256": "474cc80e825f2ccfc5e79f39358ca708ee4f5b56dbd2562255b9c065b7f0207d",
+    "destino": "scripts/iniciar_inventario.sh",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "scripts/particion.sh",
+    "origen": "principal",
+    "sha256": "eacdf9f0e110568ede7c363a47f83749a4721873f2ae89ae39988fb5ab68c1b0",
+    "destino": "scripts/particion.sh",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "scripts/preparar_inventario.sh",
+    "origen": "principal",
+    "sha256": "6b1e9ab956dec87ab3245254bb01c49e4091fcbc2f7b43872c957019588439bd",
+    "destino": "scripts/preparar_inventario.sh",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "scripts/verificar_conectividad.py",
+    "origen": "principal",
+    "sha256": "61b880b0de169bf76ccf67322f9fd2870e016d3fa01f60cfca425f10b3c08844",
+    "destino": "scripts/verificar_conectividad.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "taller2/.dockerignore",
+    "origen": "principal",
+    "sha256": "cd4ab52ae343d58369d1e3eb582266f359a7dfd1a063190119e17062f0dc7b87",
+    "destino": "taller2/.dockerignore",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "taller2/Dockerfile.agente",
+    "origen": "principal",
+    "sha256": "40fcecde33339a8f442552f6f9a3281bce08cb2d8af8b1026646ac4d638d13cc",
+    "destino": "archivo/versiones_anteriores/principal/taller2/Dockerfile.agente.original.txt",
+    "decision": "variante original archivada; no usada como codigo activo"
+  },
+  {
+    "origen_zip": "taller2/Dockerfile.broker",
+    "origen": "principal",
+    "sha256": "8c3313a2cef2d3639bec9996cdc4dbb7bfe59ccc8e3116fda14155160e25aa3e",
+    "destino": "taller2/Dockerfile.broker",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "taller2/Dockerfile.coordinador",
+    "origen": "principal",
+    "sha256": "8b28d1055924ff64119d3df49d2e12d1898b01b748f97f167d5a82f4e881beac",
+    "destino": "taller2/Dockerfile.coordinador",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "taller2/Dockerfile.inventario",
+    "origen": "principal",
+    "sha256": "95d645f7e3c4fdded58291c43e9cb6a3c616d9b7527f224de45a0832064c4877",
+    "destino": "archivo/despliegues_anteriores/principal/taller2/Dockerfile.inventario.original.txt",
+    "decision": "variante original archivada; no usada como codigo activo"
+  },
+  {
+    "origen_zip": "taller2/Dockerfile.inventario.dockerignore",
+    "origen": "principal",
+    "sha256": "06b57d7eb6b1681a316e1b87e1a2f647e2dd816a939ae295ceb8a28e8ac1ca8b",
+    "destino": "archivo/despliegues_anteriores/principal/taller2/Dockerfile.inventario.dockerignore.original.txt",
+    "decision": "variante original archivada; no usada como codigo activo"
+  },
+  {
+    "origen_zip": "taller2/Dockerfile.redis",
+    "origen": "principal",
+    "sha256": "0a3230e35ad0001f27e80a2e98ae7bbc25b95d6d6ace1fdc7028a35226ed02df",
+    "destino": "archivo/despliegues_anteriores/principal/taller2/Dockerfile.redis.original.txt",
+    "decision": "variante original archivada; no usada como codigo activo"
+  },
+  {
+    "origen_zip": "taller2/README.md",
+    "origen": "principal",
+    "sha256": "c3495468e5f7750616facca4a94e4f805bcf72112c6befa263093b96a929bd73",
+    "destino": "archivo/versiones_anteriores/principal/taller2/README.md.original.txt",
+    "decision": "variante original archivada; no usada como codigo activo"
+  },
+  {
+    "origen_zip": "taller2/compose.eventos.yml",
+    "origen": "principal",
+    "sha256": "f8b08ca8a72d0804763a37c85864bcab696d3e297ef1ec07605500280c848183",
+    "destino": "taller2/compose.eventos.yml",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "taller2/compose.grpc.yml",
+    "origen": "principal",
+    "sha256": "9ced5a2c8c196333b0f183fb18cd3bc86f9711caeb53199109786e24636ec3ed",
+    "destino": "taller2/compose.grpc.yml",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "taller2/compose.reservas.yml",
+    "origen": "principal",
+    "sha256": "303e75f3f5b07669742e41c03b2cddc5ffb33396d440c54051ee9559b36d18d3",
+    "destino": "taller2/compose.reservas.yml",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "taller2/compose.saga.yml",
+    "origen": "principal",
+    "sha256": "ee4fa6b0d1d1955bb6fea412ad9757b5316053b65c30b6b24ad4c95b6effc6a1",
+    "destino": "taller2/compose.saga.yml",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "taller2/config/evento.schema.json",
+    "origen": "principal",
+    "sha256": "d7dd7964a04cea60a5756730f80b4b9bf8264b13a9dc5b8bd29c29de22cd2883",
+    "destino": "taller2/config/evento.schema.json",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "taller2/config/nodos.compose.json",
+    "origen": "principal",
+    "sha256": "5a858fd7319086424211f8c7819b9aa58006401b91d05f4923881dfda6691528",
+    "destino": "archivo/despliegues_anteriores/principal/taller2/config/nodos.compose.json.original.txt",
+    "decision": "variante original archivada; no usada como codigo activo"
+  },
+  {
+    "origen_zip": "taller2/config/telematica.proto",
+    "origen": "principal",
+    "sha256": "faba448fe6090dba846d62c266146f667646fdde193df3ba0f4d33761df01917",
+    "destino": "taller2/config/telematica.proto",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "taller2/coordinador/consumir_metricas.py",
+    "origen": "principal",
+    "sha256": "528eeb073283c7ad53c89ef2413c6a9b5a3b2521f1a09565612026ec1f4f00a7",
+    "destino": "taller2/coordinador/consumir_metricas.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "taller2/coordinador/coordinador.py",
+    "origen": "principal",
+    "sha256": "3e0892533789a5ecc587ee98dcbc9a70e429a268f684063e579cf0383dd15bfc",
+    "destino": "taller2/coordinador/coordinador.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "taller2/coordinador/iniciar_saga.py",
+    "origen": "principal",
+    "sha256": "2b15e600689115e0e4da9d5e53b221214ac1c6e2e25ada82ea0bfa48e55e83d4",
+    "destino": "taller2/coordinador/iniciar_saga.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "taller2/docker-compose.yml",
+    "origen": "principal",
+    "sha256": "9774c35a51e3a7872323724147540553634b0be3aa1eb98857e20aebf27844f9",
+    "destino": "archivo/despliegues_anteriores/principal/taller2/docker-compose.yml.original.txt",
+    "decision": "variante original archivada; no usada como codigo activo"
+  },
+  {
+    "origen_zip": "taller2/evidencias/E5/E5_01_Reintentos_broker_detenido.log",
+    "origen": "principal",
+    "sha256": "c8de8ee7a275064e63f8bad4ed6f3f1a48b5034bbefb3c9ce093445dbed25c0f",
+    "destino": "evidencias/taller2/E5/E5_01_Reintentos_broker_detenido.log",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "taller2/evidencias/E5/E5_02_Publicacion_con_broker_disponible.log",
+    "origen": "principal",
+    "sha256": "dd1225605293006736e35306310d12d817ace42dcf6a95e9df2fd48655ac2687",
+    "destino": "evidencias/taller2/E5/E5_02_Publicacion_con_broker_disponible.log",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "taller2/evidencias/E5/E5_03_Recuperacion_mismo_mensaje.log",
+    "origen": "principal",
+    "sha256": "f8524ab9e3820af018bf8e9af7246817dcba36f66c319a2d6856574eb5f38906",
+    "destino": "evidencias/taller2/E5/E5_03_Recuperacion_mismo_mensaje.log",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "taller2/productor/agente.py",
+    "origen": "principal",
+    "sha256": "7314410a852b673cd679cceb85a70dcbc0063f8ebe8d8d3286a3611d9e74c84b",
+    "destino": "archivo/versiones_anteriores/principal/taller2/productor/agente.py.original.txt",
+    "decision": "variante original archivada; no usada como codigo activo"
+  },
+  {
+    "origen_zip": "taller2/productor/consumir_eventos.py",
+    "origen": "principal",
+    "sha256": "1abb3b631539c40828b2c69a9374ed85219528b0d058456c70c90718f799bb1d",
+    "destino": "taller2/productor/consumir_eventos.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "taller2/productor/ejecutar_metricas.py",
+    "origen": "principal",
+    "sha256": "661374724627c41712708b2db7b0069c0ff3af2259b5d7e2ec5cf2e5c8ae8f5b",
+    "destino": "taller2/productor/ejecutar_metricas.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "taller2/productor/eventos_procesados.py",
+    "origen": "principal",
+    "sha256": "4a4707963d113bdf9db81db9a11267ba854780504573e28c0c162dd58341d0a0",
+    "destino": "taller2/productor/eventos_procesados.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "taller2/productor/prueba_reintentos.py",
+    "origen": "principal",
+    "sha256": "6cad8eb2368f31c757656bbd3d9de458a1a750cf07419e2e26aa7d59baded1c7",
+    "destino": "taller2/productor/prueba_reintentos.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "taller2/saga/ejecutar.py",
+    "origen": "principal",
+    "sha256": "56b5a3f86adddb1e37a239b07303b00e98eb14205a759501cf35d9c916f94d88",
+    "destino": "taller2/saga/ejecutar.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "taller2/saga/estado.py",
+    "origen": "principal",
+    "sha256": "786b73b5b05ae334a389c32142670c804f912ba79dbd5999356c517336d4d152",
+    "destino": "taller2/saga/estado.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "taller2/saga/inventario.py",
+    "origen": "principal",
+    "sha256": "edb697b07b3a17004d97981bdc3d166b4e74c7c94071f11c725eca7468f29e39",
+    "destino": "taller2/saga/inventario.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "taller2/saga/orquestador.py",
+    "origen": "principal",
+    "sha256": "dc8ae59ec92bcb1a5dd78de3aaf674ca83a0df2cc9fed6cf7a82274403cb4f6c",
+    "destino": "taller2/saga/orquestador.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "taller2/saga/probar_grpc.py",
+    "origen": "principal",
+    "sha256": "8f229c1248a0b9535199b49d627ee13a4248b2bba7fe669059470a4c9dd66bc2",
+    "destino": "taller2/saga/probar_grpc.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "taller2/saga/reservas.py",
+    "origen": "principal",
+    "sha256": "638cca305765ab30dfbadd939d0b39bf959b84f51a1c124ae164a5b0f5b89a56",
+    "destino": "taller2/saga/reservas.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "taller2/saga/servicio_reservas.py",
+    "origen": "principal",
+    "sha256": "f0998986c4b09ee27eb8ea566b03d02f4f5fc0efb82782fbd4a846d338fc4ee3",
+    "destino": "taller2/saga/servicio_reservas.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/.gitignore",
+    "origen": "nodo1_agente",
+    "sha256": "7e5fe2fa5105437d565517b2ee24a76da2a27bfb78f870c4076771295d153048",
+    "destino": "archivo/versiones_anteriores/principal/.gitignore.original.txt",
+    "decision": "duplicado de variante archivada"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/PF_instalar_lider_dinamico.py",
+    "origen": "nodo1_agente",
+    "sha256": "91f4fc28646b8c1012ba5a2ba3b2cbe3f1f5a77c0a4e8abc739ee7908b9bbfd5",
+    "destino": "PF_instalar_lider_dinamico.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/PF_instalar_metricas_reales.py",
+    "origen": "nodo1_agente",
+    "sha256": "20c682f3957f1783c513385fd14b7c50b250bc908863df6d3282185615d3cf07",
+    "destino": "PF_instalar_metricas_reales.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/PF_instalar_productor_metricas.py",
+    "origen": "nodo1_agente",
+    "sha256": "1f623dd7327425ab00dec6a4d92201b4ae55d3bc81d2207c5df348bc68f3d659",
+    "destino": "PF_instalar_productor_metricas.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/PF_medir_latencia_grpc.py",
+    "origen": "nodo1_agente",
+    "sha256": "9e635cbe7123902da98ccd39dacb6ff23fced99a11755ad1cea99e464f3f5386",
+    "destino": "PF_medir_latencia_grpc.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/PF_prueba_lamport.py",
+    "origen": "nodo1_agente",
+    "sha256": "4f7b387027d2f7c848d62c7953a4eb20f17d6f695f0ddfeb8a987213e866cd72",
+    "destino": "PF_prueba_lamport.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/README.md",
+    "origen": "nodo1_agente",
+    "sha256": "53971146abd6938869ff3c46a634aff1c4e72161b59966dc10084672262931d7",
+    "destino": "archivo/versiones_anteriores/principal/README.md.original.txt",
+    "decision": "duplicado de variante archivada"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/agentes/README.md",
+    "origen": "nodo1_agente",
+    "sha256": "9a48ae6b72d3c6faa4fd71e58870b88520f00904d3f25f4c87ac14dc685861f5",
+    "destino": "agentes/README.md",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/agentes/__init__.py",
+    "origen": "nodo1_agente",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "destino": "agentes/__init__.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/agentes/cliente.py",
+    "origen": "nodo1_agente",
+    "sha256": "fb67fb40312820fb17fd71f214f32eb19d921221c3c86964b31e68ebc65087f8",
+    "destino": "agentes/cliente.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/config/inventario.example.json",
+    "origen": "nodo1_agente",
+    "sha256": "415c11d490bbb56a670e283a642e8432c2f0f98548d9e036d1dda8aa5b0c77a3",
+    "destino": "config/inventario.example.json",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/coordinador/README.md",
+    "origen": "nodo1_agente",
+    "sha256": "f4427d783843d357599dd2ec7bc1ff090267a421c7972d6acba71f84d4ce3045",
+    "destino": "coordinador/README.md",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/coordinador/__init__.py",
+    "origen": "nodo1_agente",
+    "sha256": "3ef02fa50cf13e62981e641337443e9d31aa09d74b7adf6a61a86d83959541d2",
+    "destino": "coordinador/__init__.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/coordinador/bitacora.py",
+    "origen": "nodo1_agente",
+    "sha256": "45939656888d57fd01f8ee880bf918a635f85f118d6a70d8813c55f11b6d460a",
+    "destino": "coordinador/bitacora.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/coordinador/motor.py",
+    "origen": "nodo1_agente",
+    "sha256": "06f8d6d903524473f28a7d0bc342d1bd8f9a4e10020b9242d07d2529789fdaa5",
+    "destino": "coordinador/motor.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/coordinador/nodo.py",
+    "origen": "nodo1_agente",
+    "sha256": "58e05ea376da95a9b42bdfbeb13674916458faedf1556018f76005fbf0574467",
+    "destino": "coordinador/nodo.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/coordinador/nodos.json",
+    "origen": "nodo1_agente",
+    "sha256": "258b0865deed401eb6e91295aa6aae4e2a4e0866344b1e23575a8657be508483",
+    "destino": "coordinador/nodos.json",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/coordinador/redis_inventario.py",
+    "origen": "nodo1_agente",
+    "sha256": "8cbf415a004fa478c75d9985940bf2c552df39c0dcc5db2cec39abf58ef9121f",
+    "destino": "coordinador/redis_inventario.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/coordinador/versiones.py",
+    "origen": "nodo1_agente",
+    "sha256": "d82f9125861ae9c5d0c4786335a1de35fc9d1f4f1cf36306bd2d8f15af857b17",
+    "destino": "coordinador/versiones.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/E3/Imagen1.jpeg",
+    "origen": "nodo1_agente",
+    "sha256": "311106cdc2dc0960811c9276656f1c4ec810402139a9c44f1b6c6785f3001050",
+    "destino": "evidencias/taller1/E3/Imagen1.jpeg",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/E3/Imagen10.jpeg",
+    "origen": "nodo1_agente",
+    "sha256": "9453874f85aa613d03c2aefbabc3602e0b38fefe363d51224dd219068c3e8fd5",
+    "destino": "evidencias/taller1/E3/Imagen10.jpeg",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/E3/Imagen11.jpeg",
+    "origen": "nodo1_agente",
+    "sha256": "407d812b5d35e32d565606eebb030f282965c13d0eb3ccf71d383d1a40435d95",
+    "destino": "evidencias/taller1/E3/Imagen11.jpeg",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/E3/Imagen2.jpeg",
+    "origen": "nodo1_agente",
+    "sha256": "2d38f463dac5d8870fd6de9230b9b235c899f2dc3c06028ee46e3e5c61f1c0de",
+    "destino": "evidencias/taller1/E3/Imagen2.jpeg",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/E3/Imagen3.jpeg",
+    "origen": "nodo1_agente",
+    "sha256": "0aa3e09054f85b730d8ed5fe519dff6ff6082f255441bdba95cb81081e6667bd",
+    "destino": "evidencias/taller1/E3/Imagen3.jpeg",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/E3/Imagen4.jpeg",
+    "origen": "nodo1_agente",
+    "sha256": "8e386ecb5d04dccf563978dc7b5862c2f0872dae5d0c7a523810b3b5bca5ccfe",
+    "destino": "evidencias/taller1/E3/Imagen4.jpeg",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/E3/Imagen5.jpeg",
+    "origen": "nodo1_agente",
+    "sha256": "8be8b36f30d453c9deed8ad3ad4caa1139368ac41439fe14113c81fe7cb8abb0",
+    "destino": "evidencias/taller1/E3/Imagen5.jpeg",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/E3/Imagen6.jpeg",
+    "origen": "nodo1_agente",
+    "sha256": "d4633523f66298300816e1880cf36243f80eeec7903210f9e660dd99cf6dd323",
+    "destino": "evidencias/taller1/E3/Imagen6.jpeg",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/E3/Imagen7.jpeg",
+    "origen": "nodo1_agente",
+    "sha256": "99e5341cbd94b24464981cb0874ac9a23520f420c7ff68081c56bca62495f423",
+    "destino": "evidencias/taller1/E3/Imagen7.jpeg",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/E3/Imagen8.jpeg",
+    "origen": "nodo1_agente",
+    "sha256": "c168067802c5e1506b3ab0092ab008b2fbea5697811d89fb5b089957944d0f31",
+    "destino": "evidencias/taller1/E3/Imagen8.jpeg",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/E3/Imagen9.jpeg",
+    "origen": "nodo1_agente",
+    "sha256": "96951d82c4211d2cc80f5f7ff718b1249aa2673a7a0c8fb92cdc6db217e0916d",
+    "destino": "evidencias/taller1/E3/Imagen9.jpeg",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/E3/README.md",
+    "origen": "nodo1_agente",
+    "sha256": "29d0d542ebd4f506fa2e5c043e2aeda0ababeaa7fa671b11dd7b1bc1bf4bf40a",
+    "destino": "archivo/versiones_anteriores/principal/evidencias/E3/README.md.original.txt",
+    "decision": "duplicado de variante archivada"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/E4/README.md",
+    "origen": "nodo1_agente",
+    "sha256": "cab1ad9e4805e54f046af248a58e2130cd3a5454e85563b53d3e222256f5a036",
+    "destino": "archivo/versiones_anteriores/principal/evidencias/E4/README.md.original.txt",
+    "decision": "duplicado de variante archivada"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/E4/nodo1_e4_coordinada.log",
+    "origen": "nodo1_agente",
+    "sha256": "d9198b63d303e83805fc9d3eb9ee88eda858f7ca339fff5033c1e50966ebca93",
+    "destino": "evidencias/taller1/E4/nodo1_e4_coordinada.log",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/E4/nodo2_e4_coordinada.log",
+    "origen": "nodo1_agente",
+    "sha256": "4ee86f97de929b6f58f3da99b7329b97a96b5efb73134ba6ed3cc18d1ebaf118",
+    "destino": "evidencias/taller1/E4/nodo2_e4_coordinada.log",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/E4/nodo3_e4_coordinada.log",
+    "origen": "nodo1_agente",
+    "sha256": "a0ad2f90b4bb4f104643c80741e26a4b76c7de3197dbfc33b9697002976aca32",
+    "destino": "evidencias/taller1/E4/nodo3_e4_coordinada.log",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/E5/README.md",
+    "origen": "nodo1_agente",
+    "sha256": "503c90821116c12b86a18be3bf0ea046c10279474f48e948e7f7b2d8585d86da",
+    "destino": "archivo/versiones_anteriores/principal/evidencias/E5/README.md.original.txt",
+    "decision": "duplicado de variante archivada"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/E5/nodo1/E5_antes_20261110T043256_354051.csv",
+    "origen": "nodo1_agente",
+    "sha256": "22a36d06f5e2a3e3b2bec2689fab92e4ceef3a2ed95111ecc0678242480ef9f3",
+    "destino": "evidencias/taller1/E5/nodo1/E5_antes_20261110T043256_354051.csv",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/E5/nodo1/E5_antes_20261110T043256_354051.json",
+    "origen": "nodo1_agente",
+    "sha256": "9b5622ce3db57b30c78c05327acb3c5ef9a0dcf4ff6b3ca19d3157b846e678fc",
+    "destino": "evidencias/taller1/E5/nodo1/E5_antes_20261110T043256_354051.json",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/E5/nodo1/E5_despues_20261110T044649_486978.csv",
+    "origen": "nodo1_agente",
+    "sha256": "009cebe66f8bfa4e0312394f31b7bc7893ea7d93d21b1a716ece0501e6701eaa",
+    "destino": "evidencias/taller1/E5/nodo1/E5_despues_20261110T044649_486978.csv",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/E5/nodo1/E5_despues_20261110T044649_486978.json",
+    "origen": "nodo1_agente",
+    "sha256": "cef3aa4ce15db503fbb83bd4746dcc6a697e2550f720776e9c08072789c3d876",
+    "destino": "evidencias/taller1/E5/nodo1/E5_despues_20261110T044649_486978.json",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/E5/nodo1/E5_durante_grupo_20261110T044312_490178.csv",
+    "origen": "nodo1_agente",
+    "sha256": "61b4e7520981fadd76514825a59bc63783fb3b7675668227045d2e13b255cc61",
+    "destino": "evidencias/taller1/E5/nodo1/E5_durante_grupo_20261110T044312_490178.csv",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/E5/nodo1/E5_durante_grupo_20261110T044312_490178.json",
+    "origen": "nodo1_agente",
+    "sha256": "370306f0b9f3e1960c836bb0cd4b76b3745332acf51c80a2bd74aa7db318465a",
+    "destino": "evidencias/taller1/E5/nodo1/E5_durante_grupo_20261110T044312_490178.json",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/E5/nodo1/eventos_inventario.jsonl",
+    "origen": "nodo1_agente",
+    "sha256": "2fae0d9b4243f9493f665928e5fbe017a8fcb0f590b2302f188829551e0b9e72",
+    "destino": "evidencias/taller1/E5/nodo1/eventos_inventario.jsonl",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/E5/nodo1/inventario_inicial_20261110T042820_692622.csv",
+    "origen": "nodo1_agente",
+    "sha256": "447c1a500fd015805dea48205f35260e5a2aa6556bc3368c1f384212d870268e",
+    "destino": "evidencias/taller1/E5/nodo1/inventario_inicial_20261110T042820_692622.csv",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/E5/nodo1/inventario_inicial_20261110T042820_692622.json",
+    "origen": "nodo1_agente",
+    "sha256": "e67113c4c191a7f9a5be6b2c05947625d4a0d7d75da4a158418125a4414ef1ff",
+    "destino": "evidencias/taller1/E5/nodo1/inventario_inicial_20261110T042820_692622.json",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/E5/nodo1/nodo1_inventario.log",
+    "origen": "nodo1_agente",
+    "sha256": "2fae0d9b4243f9493f665928e5fbe017a8fcb0f590b2302f188829551e0b9e72",
+    "destino": "evidencias/taller1/E5/nodo1/eventos_inventario.jsonl",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/E5/nodo2/eventos_inventario.jsonl",
+    "origen": "nodo1_agente",
+    "sha256": "4e7cc281b74d925c5e34953194659f711f32dd870af9a91aec1f70f0d5c8fa53",
+    "destino": "evidencias/taller1/E5/nodo2/eventos_inventario.jsonl",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/E5/nodo2/inventario_inicial_20261110T021012_434967.csv",
+    "origen": "nodo1_agente",
+    "sha256": "447c1a500fd015805dea48205f35260e5a2aa6556bc3368c1f384212d870268e",
+    "destino": "evidencias/taller1/E5/nodo1/inventario_inicial_20261110T042820_692622.csv",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/E5/nodo2/inventario_inicial_20261110T021012_434967.json",
+    "origen": "nodo1_agente",
+    "sha256": "6ad4019dd48b7028f60fa43877a6506a60e6b8325a5e6a673f9a491e1a9be239",
+    "destino": "evidencias/taller1/E5/nodo2/inventario_inicial_20261110T021012_434967.json",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/E5/nodo3/E5_durante_aislado_20261110T044137_930156.csv",
+    "origen": "nodo1_agente",
+    "sha256": "e3068f3670f138dcabc9d7ff6d08a9a78a56c2bdcf58b01703633da832aa54cc",
+    "destino": "evidencias/taller1/E5/nodo3/E5_durante_aislado_20261110T044137_930156.csv",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/E5/nodo3/E5_durante_aislado_20261110T044137_930156.json",
+    "origen": "nodo1_agente",
+    "sha256": "5f699460648013f531c1050bb26c52b2cb53fc6ddc70459e151154d9f033c849",
+    "destino": "evidencias/taller1/E5/nodo3/E5_durante_aislado_20261110T044137_930156.json",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/E5/nodo3/cierre_20261110T045602_673488.csv",
+    "origen": "nodo1_agente",
+    "sha256": "c025071e784e67ff0c487551fa01e74114fbf8f213583ee6ce1f46f846c41ddb",
+    "destino": "evidencias/taller1/E5/nodo3/cierre_20261110T045602_673488.csv",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/E5/nodo3/cierre_20261110T045602_673488.json",
+    "origen": "nodo1_agente",
+    "sha256": "701887e199f070bfced25ea042a1bd37f95f3ae4d254ca1d1ef7c2c4f530e4ae",
+    "destino": "evidencias/taller1/E5/nodo3/cierre_20261110T045602_673488.json",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/E5/nodo3/eventos_inventario.jsonl",
+    "origen": "nodo1_agente",
+    "sha256": "4042f8f290eb86d2ed0633bc35a4fc47d828491976eb96525f06a673016a563e",
+    "destino": "evidencias/taller1/E5/nodo3/eventos_inventario.jsonl",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/E5/nodo3/inventario_inicial_20261110T042835_634543.csv",
+    "origen": "nodo1_agente",
+    "sha256": "447c1a500fd015805dea48205f35260e5a2aa6556bc3368c1f384212d870268e",
+    "destino": "evidencias/taller1/E5/nodo1/inventario_inicial_20261110T042820_692622.csv",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/E5/nodo3/inventario_inicial_20261110T042835_634543.json",
+    "origen": "nodo1_agente",
+    "sha256": "c1c14e54ec0a7f7cc0cc3beac0d8ce9f86a7d0d46c212cb3145ee46eb9316e69",
+    "destino": "evidencias/taller1/E5/nodo3/inventario_inicial_20261110T042835_634543.json",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/README.md",
+    "origen": "nodo1_agente",
+    "sha256": "5926c20a4cbd2ffa392dbcdc1060701c76952655be1fddd458f2f8446cb8bb4d",
+    "destino": "archivo/versiones_anteriores/principal/evidencias/README.md.original.txt",
+    "decision": "duplicado de variante archivada"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/proyecto_final/agentes/nodo1_metricas_reales.log",
+    "origen": "nodo1_agente",
+    "sha256": "f43f7560048cecb408247131a481a3cdbdd3f3d4a499fa4f18710feb13e40f82",
+    "destino": "evidencias/proyecto_final/agentes/nodo1_metricas_reales.log",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/proyecto_final/agentes/pf-agente-nodo1_broker.log",
+    "origen": "nodo1_agente",
+    "sha256": "2b83675a3b26dee6b705e9605abaac0caad6498c47725c72e1622426d64c0f1f",
+    "destino": "evidencias/proyecto_final/agentes/pf-agente-nodo1_broker.log",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/proyecto_final/caos/consulta_nodo2_diagnostico.log",
+    "origen": "nodo1_agente",
+    "sha256": "781934d4bafb9465b9b07798a0447ee790c4969a2086e555529276594d72ff1b",
+    "destino": "evidencias/proyecto_final/caos/consulta_nodo2_diagnostico.log",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/proyecto_final/caos/nodo1_durante_caida_lider.json",
+    "origen": "nodo1_agente",
+    "sha256": "872551c816d2b8c32989487dc98b4d43be03e4a60505b651e6339cddcff4d01d",
+    "destino": "evidencias/proyecto_final/caos/nodo1_durante_caida_lider.json",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/proyecto_final/caos/nodo2_durante_caida_lider.json",
+    "origen": "nodo1_agente",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "destino": "evidencias/incidencias/archivos_vacios/nodo1_agente/caos/nodo2_durante_caida_lider.json",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/evidencias/proyecto_final/latencia/grpc_nodo1_20261201T200924.json",
+    "origen": "nodo1_agente",
+    "sha256": "5c75e3db9162fb4a51370344f8389a56fdd6f97f9cd510df96fc1b398a931b48",
+    "destino": "evidencias/proyecto_final/latencia/grpc_nodo1_20261201T200924.json",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/pruebas/__init__.py",
+    "origen": "nodo1_agente",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "destino": "pruebas/__init__.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/pruebas/apoyo.py",
+    "origen": "nodo1_agente",
+    "sha256": "ba827aeae33236b60615465487340653ebad8bb39991932405aef64a44dc90df",
+    "destino": "pruebas/apoyo.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/pruebas/proyecto_final/broker/test_publicador_metricas.py",
+    "origen": "nodo1_agente",
+    "sha256": "51cedd7815c360fe481b08369c40b8852cb7e62819e501f6d2720771d402b48e",
+    "destino": "pruebas/proyecto_final/broker/test_publicador_metricas.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/pruebas/test_cluster.py",
+    "origen": "nodo1_agente",
+    "sha256": "dcadc554fe8b734013f7112366bc7909ba9805487ba4a09602bac9f2564eacbf",
+    "destino": "pruebas/test_cluster.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/pruebas/test_compatibilidad.py",
+    "origen": "nodo1_agente",
+    "sha256": "2ec28f6234e8b37f3ed4d4cb3f967269103da5ca92111963e8cd576942b5ec2f",
+    "destino": "pruebas/test_compatibilidad.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/pruebas/test_regresion.py",
+    "origen": "nodo1_agente",
+    "sha256": "86de93f141bfe11167c28cc2b6adca90c2fddb55a25a7f324a4b4fea28a4ad1c",
+    "destino": "pruebas/test_regresion.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/pruebas/test_versiones.py",
+    "origen": "nodo1_agente",
+    "sha256": "fe7feb4ce6c831f832ea427fa821d5d5f178ea83eef9b97731a1faac930db66f",
+    "destino": "pruebas/test_versiones.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/scripts/capturar_estado.py",
+    "origen": "nodo1_agente",
+    "sha256": "b06134abfcbe51713b71929b4343a4e966a507ec0f6aab6bb065b2de3d1ad5ef",
+    "destino": "scripts/capturar_estado.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/scripts/iniciar_inventario.sh",
+    "origen": "nodo1_agente",
+    "sha256": "474cc80e825f2ccfc5e79f39358ca708ee4f5b56dbd2562255b9c065b7f0207d",
+    "destino": "scripts/iniciar_inventario.sh",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/scripts/particion.sh",
+    "origen": "nodo1_agente",
+    "sha256": "eacdf9f0e110568ede7c363a47f83749a4721873f2ae89ae39988fb5ab68c1b0",
+    "destino": "scripts/particion.sh",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/scripts/verificar_conectividad.py",
+    "origen": "nodo1_agente",
+    "sha256": "61b880b0de169bf76ccf67322f9fd2870e016d3fa01f60cfca425f10b3c08844",
+    "destino": "scripts/verificar_conectividad.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/taller2/.dockerignore",
+    "origen": "nodo1_agente",
+    "sha256": "6db06de170aa3343a26a66f0e6d45c2e8b6e1c318e114b6e5a3416ef2a056e78",
+    "destino": "archivo/versiones_anteriores/nodo1_agente/taller2/.dockerignore.original.txt",
+    "decision": "variante original archivada; no usada como codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/taller2/Dockerfile.agente",
+    "origen": "nodo1_agente",
+    "sha256": "16e1e614c5a7c7c34b5d1b0782a4c13f1081fa6ef56155e014eafa0381d07790",
+    "destino": "taller2/Dockerfile.agente",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/taller2/Dockerfile.agente.dockerignore",
+    "origen": "nodo1_agente",
+    "sha256": "ed63526e5a6dd95766dc70d4c97a2cb60db1218d2223cadb5c5bd49f69893156",
+    "destino": "taller2/Dockerfile.agente.dockerignore",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/taller2/Dockerfile.broker",
+    "origen": "nodo1_agente",
+    "sha256": "8c3313a2cef2d3639bec9996cdc4dbb7bfe59ccc8e3116fda14155160e25aa3e",
+    "destino": "taller2/Dockerfile.broker",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/taller2/Dockerfile.coordinador",
+    "origen": "nodo1_agente",
+    "sha256": "8b28d1055924ff64119d3df49d2e12d1898b01b748f97f167d5a82f4e881beac",
+    "destino": "taller2/Dockerfile.coordinador",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/taller2/Dockerfile.inventario",
+    "origen": "nodo1_agente",
+    "sha256": "95d645f7e3c4fdded58291c43e9cb6a3c616d9b7527f224de45a0832064c4877",
+    "destino": "archivo/despliegues_anteriores/principal/taller2/Dockerfile.inventario.original.txt",
+    "decision": "duplicado de variante archivada"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/taller2/Dockerfile.inventario.dockerignore",
+    "origen": "nodo1_agente",
+    "sha256": "06b57d7eb6b1681a316e1b87e1a2f647e2dd816a939ae295ceb8a28e8ac1ca8b",
+    "destino": "archivo/despliegues_anteriores/principal/taller2/Dockerfile.inventario.dockerignore.original.txt",
+    "decision": "duplicado de variante archivada"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/taller2/Dockerfile.redis",
+    "origen": "nodo1_agente",
+    "sha256": "0a3230e35ad0001f27e80a2e98ae7bbc25b95d6d6ace1fdc7028a35226ed02df",
+    "destino": "archivo/despliegues_anteriores/principal/taller2/Dockerfile.redis.original.txt",
+    "decision": "duplicado de variante archivada"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/taller2/README.md",
+    "origen": "nodo1_agente",
+    "sha256": "c3495468e5f7750616facca4a94e4f805bcf72112c6befa263093b96a929bd73",
+    "destino": "archivo/versiones_anteriores/principal/taller2/README.md.original.txt",
+    "decision": "duplicado de variante archivada"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/taller2/compose.agente-broker.yml",
+    "origen": "nodo1_agente",
+    "sha256": "536b0c095b6c7432317aed384d7b50f8bea931136dd8b66e0998fffb3708c85e",
+    "destino": "taller2/compose.agente-broker.yml",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/taller2/compose.agente.yml",
+    "origen": "nodo1_agente",
+    "sha256": "6cd91ea7753d2940463f6f78f2babd7854e86ce6c6fe5b9cfb6e796fbc8c8afe",
+    "destino": "taller2/compose.agente.yml",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/taller2/compose.metricas-reales.yml",
+    "origen": "nodo1_agente",
+    "sha256": "a64ba368ef318c83f48f238cc4e5c224076a0e12ab3946b63b9ca9afdc05db6f",
+    "destino": "taller2/compose.metricas-reales.yml",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/taller2/config/evento.schema.json",
+    "origen": "nodo1_agente",
+    "sha256": "d7dd7964a04cea60a5756730f80b4b9bf8264b13a9dc5b8bd29c29de22cd2883",
+    "destino": "taller2/config/evento.schema.json",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/taller2/config/nodos.compose.json",
+    "origen": "nodo1_agente",
+    "sha256": "5a858fd7319086424211f8c7819b9aa58006401b91d05f4923881dfda6691528",
+    "destino": "archivo/despliegues_anteriores/principal/taller2/config/nodos.compose.json.original.txt",
+    "decision": "duplicado de variante archivada"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/taller2/config/telematica.proto",
+    "origen": "nodo1_agente",
+    "sha256": "faba448fe6090dba846d62c266146f667646fdde193df3ba0f4d33761df01917",
+    "destino": "taller2/config/telematica.proto",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/taller2/coordinador/coordinador.py",
+    "origen": "nodo1_agente",
+    "sha256": "3e0892533789a5ecc587ee98dcbc9a70e429a268f684063e579cf0383dd15bfc",
+    "destino": "taller2/coordinador/coordinador.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/taller2/docker-compose.yml",
+    "origen": "nodo1_agente",
+    "sha256": "9774c35a51e3a7872323724147540553634b0be3aa1eb98857e20aebf27844f9",
+    "destino": "archivo/despliegues_anteriores/principal/taller2/docker-compose.yml.original.txt",
+    "decision": "duplicado de variante archivada"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/taller2/evidencias/E5/E5_01_Reintentos_broker_detenido.log",
+    "origen": "nodo1_agente",
+    "sha256": "c8de8ee7a275064e63f8bad4ed6f3f1a48b5034bbefb3c9ce093445dbed25c0f",
+    "destino": "evidencias/taller2/E5/E5_01_Reintentos_broker_detenido.log",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/taller2/evidencias/E5/E5_02_Publicacion_con_broker_disponible.log",
+    "origen": "nodo1_agente",
+    "sha256": "dd1225605293006736e35306310d12d817ace42dcf6a95e9df2fd48655ac2687",
+    "destino": "evidencias/taller2/E5/E5_02_Publicacion_con_broker_disponible.log",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/taller2/evidencias/E5/E5_03_Recuperacion_mismo_mensaje.log",
+    "origen": "nodo1_agente",
+    "sha256": "f8524ab9e3820af018bf8e9af7246817dcba36f66c319a2d6856574eb5f38906",
+    "destino": "evidencias/taller2/E5/E5_03_Recuperacion_mismo_mensaje.log",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/taller2/productor/agente.py",
+    "origen": "nodo1_agente",
+    "sha256": "e4f7d9dff10daa462337f124640874abf81c95a48d6a1a632af5e6855e70586c",
+    "destino": "taller2/productor/agente.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/taller2/productor/broker_metricas.py",
+    "origen": "nodo1_agente",
+    "sha256": "1674caa12a888ce7e2f62ae9a39f77632907ffcb334d99ec870f25a97fefcf4d",
+    "destino": "taller2/productor/broker_metricas.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/taller2/productor/consumir_eventos.py",
+    "origen": "nodo1_agente",
+    "sha256": "1abb3b631539c40828b2c69a9374ed85219528b0d058456c70c90718f799bb1d",
+    "destino": "taller2/productor/consumir_eventos.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/taller2/productor/ejecutar_metricas.py",
+    "origen": "nodo1_agente",
+    "sha256": "661374724627c41712708b2db7b0069c0ff3af2259b5d7e2ec5cf2e5c8ae8f5b",
+    "destino": "taller2/productor/ejecutar_metricas.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/taller2/productor/eventos_procesados.py",
+    "origen": "nodo1_agente",
+    "sha256": "4a4707963d113bdf9db81db9a11267ba854780504573e28c0c162dd58341d0a0",
+    "destino": "taller2/productor/eventos_procesados.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/taller2/productor/prueba_reintentos.py",
+    "origen": "nodo1_agente",
+    "sha256": "6cad8eb2368f31c757656bbd3d9de458a1a750cf07419e2e26aa7d59baded1c7",
+    "destino": "taller2/productor/prueba_reintentos.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/taller2/saga/ejecutar.py",
+    "origen": "nodo1_agente",
+    "sha256": "56b5a3f86adddb1e37a239b07303b00e98eb14205a759501cf35d9c916f94d88",
+    "destino": "taller2/saga/ejecutar.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/taller2/saga/estado.py",
+    "origen": "nodo1_agente",
+    "sha256": "786b73b5b05ae334a389c32142670c804f912ba79dbd5999356c517336d4d152",
+    "destino": "taller2/saga/estado.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/taller2/saga/inventario.py",
+    "origen": "nodo1_agente",
+    "sha256": "1d278ca20cb30f487cd50f566ee91ca894b41a4e230b0667344f37f0d55cc05f",
+    "destino": "archivo/versiones_anteriores/nodo1_agente/taller2/saga/inventario.py.original.txt",
+    "decision": "variante original archivada; no usada como codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/taller2/saga/orquestador.py",
+    "origen": "nodo1_agente",
+    "sha256": "dc8ae59ec92bcb1a5dd78de3aaf674ca83a0df2cc9fed6cf7a82274403cb4f6c",
+    "destino": "taller2/saga/orquestador.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/taller2/saga/probar_grpc.py",
+    "origen": "nodo1_agente",
+    "sha256": "8f229c1248a0b9535199b49d627ee13a4248b2bba7fe669059470a4c9dd66bc2",
+    "destino": "taller2/saga/probar_grpc.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/taller2/saga/reservas.py",
+    "origen": "nodo1_agente",
+    "sha256": "638cca305765ab30dfbadd939d0b39bf959b84f51a1c124ae164a5b0f5b89a56",
+    "destino": "taller2/saga/reservas.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/repositorio/taller2/saga/servicio_reservas.py",
+    "origen": "nodo1_agente",
+    "sha256": "f0998986c4b09ee27eb8ea566b03d02f4f5fc0efb82782fbd4a846d338fc4ee3",
+    "destino": "taller2/saga/servicio_reservas.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/.gitignore",
+    "origen": "nodo1_inventario",
+    "sha256": "6a2c8af1d8fe4053958b9e5548c0cfc48a090d8e699a853b818c7c9e6ae3f730",
+    "destino": "archivo/versiones_anteriores/nodo1_inventario/.gitignore.original.txt",
+    "decision": "variante original archivada; no usada como codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/PF_exportar_entrega.py",
+    "origen": "nodo1_inventario",
+    "sha256": "a3e68f70021c01e2c7f992feea10d935cd9039a07dbdf29fa0ac1a8d48b227dc",
+    "destino": "PF_exportar_entrega.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/PF_preparar_inventario_docker.py",
+    "origen": "nodo1_inventario",
+    "sha256": "756e2a3d88759c99901269109fdb4c44a5be79f425ed541a23c4b5a191f45b85",
+    "destino": "archivo/versiones_anteriores/nodo1_inventario/PF_preparar_inventario_docker.py.original.txt",
+    "decision": "variante original archivada; no usada como codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/README.md",
+    "origen": "nodo1_inventario",
+    "sha256": "a064f2bc3f3a884a291a1a3bb74aa08e630228826819f092c10cd90a05713f3d",
+    "destino": "archivo/versiones_anteriores/nodo1_inventario/README.md.original.txt",
+    "decision": "variante original archivada; no usada como codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/agentes/README.md",
+    "origen": "nodo1_inventario",
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "destino": "archivo/versiones_anteriores/nodo1_inventario/agentes/README.md.original.txt",
+    "decision": "variante original archivada; no usada como codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/agentes/__init__.py",
+    "origen": "nodo1_inventario",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "destino": "agentes/__init__.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/agentes/cliente.py",
+    "origen": "nodo1_inventario",
+    "sha256": "fb67fb40312820fb17fd71f214f32eb19d921221c3c86964b31e68ebc65087f8",
+    "destino": "agentes/cliente.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/config/inventario.example.json",
+    "origen": "nodo1_inventario",
+    "sha256": "415c11d490bbb56a670e283a642e8432c2f0f98548d9e036d1dda8aa5b0c77a3",
+    "destino": "config/inventario.example.json",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/coordinador/README.md",
+    "origen": "nodo1_inventario",
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "destino": "archivo/versiones_anteriores/nodo1_inventario/coordinador/README.md.original.txt",
+    "decision": "variante original archivada; no usada como codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/coordinador/__init__.py",
+    "origen": "nodo1_inventario",
+    "sha256": "3ef02fa50cf13e62981e641337443e9d31aa09d74b7adf6a61a86d83959541d2",
+    "destino": "coordinador/__init__.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/coordinador/bitacora.py",
+    "origen": "nodo1_inventario",
+    "sha256": "45939656888d57fd01f8ee880bf918a635f85f118d6a70d8813c55f11b6d460a",
+    "destino": "coordinador/bitacora.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/coordinador/motor.py",
+    "origen": "nodo1_inventario",
+    "sha256": "7dd98827a3e9ee58414087e3c948df28b949b0fbbd152ddaa950861ec8968596",
+    "destino": "archivo/versiones_anteriores/nodo1_inventario/coordinador/motor.py.original.txt",
+    "decision": "variante original archivada; no usada como codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/coordinador/nodo.py",
+    "origen": "nodo1_inventario",
+    "sha256": "58e05ea376da95a9b42bdfbeb13674916458faedf1556018f76005fbf0574467",
+    "destino": "coordinador/nodo.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/coordinador/nodos.json",
+    "origen": "nodo1_inventario",
+    "sha256": "258b0865deed401eb6e91295aa6aae4e2a4e0866344b1e23575a8657be508483",
+    "destino": "coordinador/nodos.json",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/coordinador/redis_inventario.py",
+    "origen": "nodo1_inventario",
+    "sha256": "74b791cf20fa6a853aafc64a4338ffe967deb1c30a5abe5fdf1e0cc241977e14",
+    "destino": "archivo/versiones_anteriores/nodo1_inventario/coordinador/redis_inventario.py.original.txt",
+    "decision": "variante original archivada; no usada como codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/coordinador/versiones.py",
+    "origen": "nodo1_inventario",
+    "sha256": "d82f9125861ae9c5d0c4786335a1de35fc9d1f4f1cf36306bd2d8f15af857b17",
+    "destino": "coordinador/versiones.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/docs/PF_inventario_docker_vm.md",
+    "origen": "nodo1_inventario",
+    "sha256": "5d54d464c64bff0ddbdcc6174f3d79ec4fa5d4e2ec2cfd585cfb006787fded8e",
+    "destino": "docs/PF_inventario_docker_vm.md",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/evidencias/Imagen1.jpeg",
+    "origen": "nodo1_inventario",
+    "sha256": "311106cdc2dc0960811c9276656f1c4ec810402139a9c44f1b6c6785f3001050",
+    "destino": "evidencias/taller1/E3/Imagen1.jpeg",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/evidencias/Imagen10.jpeg",
+    "origen": "nodo1_inventario",
+    "sha256": "9453874f85aa613d03c2aefbabc3602e0b38fefe363d51224dd219068c3e8fd5",
+    "destino": "evidencias/taller1/E3/Imagen10.jpeg",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/evidencias/Imagen11.jpeg",
+    "origen": "nodo1_inventario",
+    "sha256": "407d812b5d35e32d565606eebb030f282965c13d0eb3ccf71d383d1a40435d95",
+    "destino": "evidencias/taller1/E3/Imagen11.jpeg",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/evidencias/Imagen2.jpeg",
+    "origen": "nodo1_inventario",
+    "sha256": "2d38f463dac5d8870fd6de9230b9b235c899f2dc3c06028ee46e3e5c61f1c0de",
+    "destino": "evidencias/taller1/E3/Imagen2.jpeg",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/evidencias/Imagen3.jpeg",
+    "origen": "nodo1_inventario",
+    "sha256": "0aa3e09054f85b730d8ed5fe519dff6ff6082f255441bdba95cb81081e6667bd",
+    "destino": "evidencias/taller1/E3/Imagen3.jpeg",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/evidencias/Imagen4.jpeg",
+    "origen": "nodo1_inventario",
+    "sha256": "8e386ecb5d04dccf563978dc7b5862c2f0872dae5d0c7a523810b3b5bca5ccfe",
+    "destino": "evidencias/taller1/E3/Imagen4.jpeg",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/evidencias/Imagen5.jpeg",
+    "origen": "nodo1_inventario",
+    "sha256": "8be8b36f30d453c9deed8ad3ad4caa1139368ac41439fe14113c81fe7cb8abb0",
+    "destino": "evidencias/taller1/E3/Imagen5.jpeg",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/evidencias/Imagen6.jpeg",
+    "origen": "nodo1_inventario",
+    "sha256": "d4633523f66298300816e1880cf36243f80eeec7903210f9e660dd99cf6dd323",
+    "destino": "evidencias/taller1/E3/Imagen6.jpeg",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/evidencias/Imagen7.jpeg",
+    "origen": "nodo1_inventario",
+    "sha256": "99e5341cbd94b24464981cb0874ac9a23520f420c7ff68081c56bca62495f423",
+    "destino": "evidencias/taller1/E3/Imagen7.jpeg",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/evidencias/Imagen8.jpeg",
+    "origen": "nodo1_inventario",
+    "sha256": "c168067802c5e1506b3ab0092ab008b2fbea5697811d89fb5b089957944d0f31",
+    "destino": "evidencias/taller1/E3/Imagen8.jpeg",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/evidencias/Imagen9.jpeg",
+    "origen": "nodo1_inventario",
+    "sha256": "96951d82c4211d2cc80f5f7ff718b1249aa2673a7a0c8fb92cdc6db217e0916d",
+    "destino": "evidencias/taller1/E3/Imagen9.jpeg",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/evidencias/PF_docker_nodo1_antes_20261201T203027_056423.csv",
+    "origen": "nodo1_inventario",
+    "sha256": "23404db9ac0aab90102fba1ae932f40356cb6e4c2ad4517a6d99f1d594f68cf5",
+    "destino": "evidencias/proyecto_final/docker/PF_docker_nodo1_antes_20261201T203027_056423.csv",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/evidencias/PF_docker_nodo1_antes_20261201T203027_056423.json",
+    "origen": "nodo1_inventario",
+    "sha256": "4776769362b6e209040f94dec90aec493631278786daf4246c97a2924a699fe4",
+    "destino": "evidencias/proyecto_final/docker/PF_docker_nodo1_antes_20261201T203027_056423.json",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/evidencias/README.md",
+    "origen": "nodo1_inventario",
+    "sha256": "969812d5474e67260463d9b8e095acbaac313e6cfb9e4033e9faa54f82173872",
+    "destino": "archivo/versiones_anteriores/nodo1_inventario/evidencias/README.md.original.txt",
+    "decision": "variante original archivada; no usada como codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/evidencias/nodo1/E5_antes_20261110T043256_354051.csv",
+    "origen": "nodo1_inventario",
+    "sha256": "2edca607dbe98df41278b899b4e1bb47d7ecef4daaaf618a0963bf9e498e84d0",
+    "destino": "evidencias/taller1/E5/nodo1/nodo1_inventario_E5_antes_20261110T043256_354051.csv",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/evidencias/nodo1/E5_antes_20261110T043256_354051.json",
+    "origen": "nodo1_inventario",
+    "sha256": "9b5622ce3db57b30c78c05327acb3c5ef9a0dcf4ff6b3ca19d3157b846e678fc",
+    "destino": "evidencias/taller1/E5/nodo1/E5_antes_20261110T043256_354051.json",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/evidencias/nodo1/E5_despues_20261110T044649_486978.csv",
+    "origen": "nodo1_inventario",
+    "sha256": "fcff8a27668b6bdf7f5d1dbdbd792706bc3e2a5bb8f04881b6789d6dd27e9a56",
+    "destino": "evidencias/taller1/E5/nodo1/nodo1_inventario_E5_despues_20261110T044649_486978.csv",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/evidencias/nodo1/E5_despues_20261110T044649_486978.json",
+    "origen": "nodo1_inventario",
+    "sha256": "cef3aa4ce15db503fbb83bd4746dcc6a697e2550f720776e9c08072789c3d876",
+    "destino": "evidencias/taller1/E5/nodo1/E5_despues_20261110T044649_486978.json",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/evidencias/nodo1/E5_durante_grupo_20261110T044312_490178.csv",
+    "origen": "nodo1_inventario",
+    "sha256": "86287ae82d7f8d191ffa42d20ad82ed52fed296c7ae14ee94a145db7b043afc0",
+    "destino": "evidencias/taller1/E5/nodo1/nodo1_inventario_E5_durante_grupo_20261110T044312_490178.csv",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/evidencias/nodo1/E5_durante_grupo_20261110T044312_490178.json",
+    "origen": "nodo1_inventario",
+    "sha256": "370306f0b9f3e1960c836bb0cd4b76b3745332acf51c80a2bd74aa7db318465a",
+    "destino": "evidencias/taller1/E5/nodo1/E5_durante_grupo_20261110T044312_490178.json",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/evidencias/nodo1/eventos_inventario.jsonl",
+    "origen": "nodo1_inventario",
+    "sha256": "2fae0d9b4243f9493f665928e5fbe017a8fcb0f590b2302f188829551e0b9e72",
+    "destino": "evidencias/taller1/E5/nodo1/eventos_inventario.jsonl",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/evidencias/nodo1/inventario_inicial_20261110T042820_692622.csv",
+    "origen": "nodo1_inventario",
+    "sha256": "994eeba8d2538124606c91c96c626d04fe2f15a509d99ed209b66395826f1831",
+    "destino": "evidencias/taller1/E5/nodo1/nodo1_inventario_inventario_inicial_20261110T042820_692622.csv",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/evidencias/nodo1/inventario_inicial_20261110T042820_692622.json",
+    "origen": "nodo1_inventario",
+    "sha256": "e67113c4c191a7f9a5be6b2c05947625d4a0d7d75da4a158418125a4414ef1ff",
+    "destino": "evidencias/taller1/E5/nodo1/inventario_inicial_20261110T042820_692622.json",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/evidencias/nodo1/nodo1_inventario.log",
+    "origen": "nodo1_inventario",
+    "sha256": "2fae0d9b4243f9493f665928e5fbe017a8fcb0f590b2302f188829551e0b9e72",
+    "destino": "evidencias/taller1/E5/nodo1/eventos_inventario.jsonl",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/evidencias/nodo2/eventos_inventario.jsonl",
+    "origen": "nodo1_inventario",
+    "sha256": "4e7cc281b74d925c5e34953194659f711f32dd870af9a91aec1f70f0d5c8fa53",
+    "destino": "evidencias/taller1/E5/nodo2/eventos_inventario.jsonl",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/evidencias/nodo2/inventario_inicial_20261110T021012_434967.csv",
+    "origen": "nodo1_inventario",
+    "sha256": "994eeba8d2538124606c91c96c626d04fe2f15a509d99ed209b66395826f1831",
+    "destino": "evidencias/taller1/E5/nodo1/nodo1_inventario_inventario_inicial_20261110T042820_692622.csv",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/evidencias/nodo2/inventario_inicial_20261110T021012_434967.json",
+    "origen": "nodo1_inventario",
+    "sha256": "6ad4019dd48b7028f60fa43877a6506a60e6b8325a5e6a673f9a491e1a9be239",
+    "destino": "evidencias/taller1/E5/nodo2/inventario_inicial_20261110T021012_434967.json",
+    "decision": "evidencia identica conservada una sola vez"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/evidencias/proyecto_final/caos/inventario1_sin_nodo3.json",
+    "origen": "nodo1_inventario",
+    "sha256": "26d3d1751c297bb03b980714b334180a2423817c94600245c720be02b4405ae8",
+    "destino": "evidencias/proyecto_final/caos/inventario1_sin_nodo3.json",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/evidencias/proyecto_final/caos/inventario2_despues_recuperacion.json",
+    "origen": "nodo1_inventario",
+    "sha256": "88a602c953be56f6a22b524deeca6bedb01fe349d9aaa9de8a11aea6fcf7ca3a",
+    "destino": "evidencias/proyecto_final/caos/inventario2_despues_recuperacion.json",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/evidencias/proyecto_final/caos/inventario2_sin_nodo3.json",
+    "origen": "nodo1_inventario",
+    "sha256": "f04bd561d7c89f299c7ba656bb9ee2c99203a58cc6a58663770a5582c619aea9",
+    "destino": "evidencias/proyecto_final/caos/inventario2_sin_nodo3.json",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/evidencias/proyecto_final/caos/particion_estado_local_nodo1.json",
+    "origen": "nodo1_inventario",
+    "sha256": "a4ad0ca6bfe1aa6ef3969555e6a4bad7e8653be445a13bc0a76f917161bf2063",
+    "destino": "evidencias/proyecto_final/caos/particion_estado_local_nodo1.json",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/evidencias/proyecto_final/caos/redis3_detenido_inventario1.json",
+    "origen": "nodo1_inventario",
+    "sha256": "fd315da9d3245bc64a818491cfd8da4b5940bf6d3ab4d9d8725c569fa32c52fb",
+    "destino": "evidencias/proyecto_final/caos/redis3_detenido_inventario1.json",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/evidencias/proyecto_final/caos/redis3_detenido_inventario2.json",
+    "origen": "nodo1_inventario",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "destino": "evidencias/incidencias/archivos_vacios/nodo1_inventario/caos/redis3_detenido_inventario2.json",
+    "decision": "evidencia reubicada sin cambiar contenido"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/pruebas/__init__.py",
+    "origen": "nodo1_inventario",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "destino": "pruebas/__init__.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/pruebas/apoyo.py",
+    "origen": "nodo1_inventario",
+    "sha256": "ba827aeae33236b60615465487340653ebad8bb39991932405aef64a44dc90df",
+    "destino": "pruebas/apoyo.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/pruebas/test_cluster.py",
+    "origen": "nodo1_inventario",
+    "sha256": "dcadc554fe8b734013f7112366bc7909ba9805487ba4a09602bac9f2564eacbf",
+    "destino": "pruebas/test_cluster.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/pruebas/test_compatibilidad.py",
+    "origen": "nodo1_inventario",
+    "sha256": "2ec28f6234e8b37f3ed4d4cb3f967269103da5ca92111963e8cd576942b5ec2f",
+    "destino": "pruebas/test_compatibilidad.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/pruebas/test_regresion.py",
+    "origen": "nodo1_inventario",
+    "sha256": "86de93f141bfe11167c28cc2b6adca90c2fddb55a25a7f324a4b4fea28a4ad1c",
+    "destino": "pruebas/test_regresion.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/pruebas/test_versiones.py",
+    "origen": "nodo1_inventario",
+    "sha256": "fe7feb4ce6c831f832ea427fa821d5d5f178ea83eef9b97731a1faac930db66f",
+    "destino": "pruebas/test_versiones.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/scripts/capturar_estado.py",
+    "origen": "nodo1_inventario",
+    "sha256": "b06134abfcbe51713b71929b4343a4e966a507ec0f6aab6bb065b2de3d1ad5ef",
+    "destino": "scripts/capturar_estado.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/scripts/iniciar_inventario.sh",
+    "origen": "nodo1_inventario",
+    "sha256": "028819d468342c167ffcbae90734fb86881c133f3f50bb3832dbabe0b95dc374",
+    "destino": "archivo/versiones_anteriores/nodo1_inventario/scripts/iniciar_inventario.sh.original.txt",
+    "decision": "variante original archivada; no usada como codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/scripts/particion.sh",
+    "origen": "nodo1_inventario",
+    "sha256": "d9534b183879192681efac982743ebf37db98132ce054eef363e5fa2d305720b",
+    "destino": "archivo/versiones_anteriores/nodo1_inventario/scripts/particion.sh.original.txt",
+    "decision": "variante original archivada; no usada como codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/scripts/verificar_conectividad.py",
+    "origen": "nodo1_inventario",
+    "sha256": "61b880b0de169bf76ccf67322f9fd2870e016d3fa01f60cfca425f10b3c08844",
+    "destino": "scripts/verificar_conectividad.py",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/taller2/Dockerfile.inventario.vm",
+    "origen": "nodo1_inventario",
+    "sha256": "00d8ad6480e69e622184c86d6168a748e9375c39a91036a1e36973b4aa698479",
+    "destino": "taller2/Dockerfile.inventario.vm",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/taller2/Dockerfile.inventario.vm.dockerignore",
+    "origen": "nodo1_inventario",
+    "sha256": "482a1a5af0036ab0ce19eed0cbe1e47f10bc1c1808f7c3b30be4c63916aaa30a",
+    "destino": "taller2/Dockerfile.inventario.vm.dockerignore",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/taller2/Dockerfile.redis.vm",
+    "origen": "nodo1_inventario",
+    "sha256": "49505a2182dfacd11636e58bfb148ffb0643bfde2aeeb5fa4bc18301f78e6382",
+    "destino": "taller2/Dockerfile.redis.vm",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/taller2/Dockerfile.redis.vm.dockerignore",
+    "origen": "nodo1_inventario",
+    "sha256": "27f8eb8e845cec69706c9322b65654b2b1d0c8a226bfa711f99b8b7df24c217d",
+    "destino": "taller2/Dockerfile.redis.vm.dockerignore",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/repositorio/taller2/compose.inventario-vm.yml",
+    "origen": "nodo1_inventario",
+    "sha256": "0b1bc64da711288e8878180aa80e501d467971f9a449e567bec87e80293ff357",
+    "destino": "taller2/compose.inventario-vm.yml",
+    "decision": "codigo activo o duplicado identico del codigo activo"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_agente_20261202T181955182250Z/REVISION_EXPORTACION.json",
+    "origen": "metadatos_exportacion",
+    "sha256": "add0fbb0c8893994b3ac5b7083c309eb59be1c7369329199b6bd375af0ba9801",
+    "destino": "docs/procedencia/exportaciones/nodo1_agente_20261202T181955182250Z_REVISION_EXPORTACION.json",
+    "decision": "metadatos de exportacion"
+  },
+  {
+    "origen_zip": "entrega_por_nodo/nodo1/nodo1_inventario_20261202T181937195625Z/REVISION_EXPORTACION.json",
+    "origen": "metadatos_exportacion",
+    "sha256": "becbf0e9cd8a70df9d3354e12fbd2888e566d13fc322304393b03da731f0ed35",
+    "destino": "docs/procedencia/exportaciones/nodo1_inventario_20261202T181937195625Z_REVISION_EXPORTACION.json",
+    "decision": "metadatos de exportacion"
+  }
+]
